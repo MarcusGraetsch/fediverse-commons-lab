@@ -1,12 +1,14 @@
 # 40C3 / Fediverse Assembly — open discussion proposal
 
-**Working title (DE):** Fediverse für Millionen. Ohne neue Zentralmacht.
+**Event title selected by organizer (DE):** Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus.
 
-**Working title (EN):** A Fediverse for Millions — Without New Centers of Control
+**English translation (not necessarily the official Hub title):** A Fediverse for Millions — Without Concentrating Power or Enabling Authoritarianism
 
-**Status:** Proposed self-organized session only. **Not booked.** Independent research, not a CCC/Assembly endorsement.
+**Status:** Organizer has chosen the event title and indicated the event is being created. Exact public Hub event URL, time and room have not been independently verified here. Independent research, not a CCC/Assembly endorsement.
 
 Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
+
+The shorter wording *„Ohne neue Zentralmacht“* may still appear as a slide slogan, but is **not the registered event title**.
 
 ## Description / Beschreibung
 
