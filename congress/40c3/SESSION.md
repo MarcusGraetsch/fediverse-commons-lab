@@ -4,7 +4,7 @@
 
 **English translation (not necessarily the official Hub title):** A Fediverse for Millions — Without Concentrating Power or Enabling Authoritarianism
 
-**Status:** The event has a public Hub page at the URL below. Time and room should still be checked in the official Hub before sharing. Independent research, not a CCC/Assembly endorsement.
+**Status:** The event is scheduled for 29 December 2026, 16:25–17:25 on the Fediverse Assembly stage. Independent research, not a CCC/Assembly endorsement.
 
 Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
 Event: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/

@@ -6,6 +6,7 @@ Diese Liste ist für Gespräche vor Ort gedacht. Sie ist kein zusätzlicher Arbe
 
 - Fediverse Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
 - Veranstaltung: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
+- Veranstaltungszeit: 29.12.2026, 16:25–17:25 Uhr · Fediverse Assembly Bühne
 - Projektseiten: https://working-notes.org/fediverse/
 - Interview-Notizbuch: https://working-notes.org/fediverse/interview/
 - Repository und Issues: https://github.com/MarcusGraetsch/fediverse-commons-lab

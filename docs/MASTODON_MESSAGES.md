@@ -26,13 +26,19 @@ Die Texte sind Vorschläge. Vor dem Posten bitte den Ton, den eigenen Bezug und 
 >
 > https://github.com/MarcusGraetsch/fediverse-commons-lab
 
-## 5. Zur Beteiligung einladen
+## 5. Veranstaltung mit Zeit und Ort ankündigen
+
+> Am 29.12.2026 von 16:25 bis 17:25 Uhr sprechen wir auf der Fediverse Assembly Bühne über „Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus“. Es geht um konkrete Probleme, vorhandene Projekte und die Frage, was niemals zentral werden darf. #fediverse #40c3
+>
+> https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
+
+## 6. Zur Beteiligung einladen
 
 > Du betreibst eine Instanz, moderierst, entwickelst Tools oder nutzt das Fediverse? Teile, was funktioniert, was dich Zeit kostet und was niemals zentral werden darf. Du kannst direkt mit #fediverse #40c3 posten oder ein GitHub-Issue eröffnen.
 >
 > https://github.com/MarcusGraetsch/fediverse-commons-lab/issues
 
-## 6. Interview-Notizbuch erklären
+## 7. Interview-Notizbuch erklären
 
 > Nach einem Gespräch über das Fediverse kannst du die Perspektive lokal in unserem Interview-Notizbuch festhalten. Der JSON-Export bleibt auf deinem Gerät; wenn du möchtest, kannst du die Datei anschließend an Marcus schicken. #fediverse #40c3
 >
