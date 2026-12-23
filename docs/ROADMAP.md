@@ -11,6 +11,7 @@
 - [ ] Review and test website in a working-notes feature branch.
 - [ ] Share short discussion posts without fabricated claims of affiliation or outcomes.
 - [ ] Record interviews only with informed agreement.
+- [x] Prepare a small Congress-ready checklist with the official Assembly/event links and privacy rules.
 
 ## After Congress (not guaranteed actions)
 

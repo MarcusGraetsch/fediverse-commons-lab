@@ -50,6 +50,7 @@ Open `http://localhost:8080/fediverse/` or `/fediverse/en/`. The locally exporti
 - [17 selected service/project leads](docs/research/data/service_catalog_v6_review.csv), with source links and unresolved questions
 - [Selected organizational operator examples](docs/research/data/organizational_operator_examples.csv) — deliberately no private addresses
 - [Congress posts, interviews, possible session](congress/40c3/)
+- [Congress-ready checklist](congress/40c3/ON_SITE_CHECKLIST.md)
 - [Codex handoff](ops/CODEX_HANDOFF.md), [roadmap](docs/ROADMAP.md), [asset import plan](congress/40c3/ASSET_IMPORT.md)
 
 **Original 40C3 files now in GitHub:** All 30 privacy-reviewed originals (including actual PPTX, PDFs, DOCX and the older source files) are under [`congress/40c3/originals/`](congress/40c3/originals/). [SHA-256 manifest](congress/40c3/ORIGINAL_ASSETS.md) confirms exact bytes. Only the unreviewed `research_atlas_v6_snapshot.xlsx` is held back because the public repo must not publish private operator / Impressum data without review. The previous ZIP and `ops/import_40c3_kit.sh` remain available for disaster recovery, but **do not re-import duplicates**.
