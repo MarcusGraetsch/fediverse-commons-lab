@@ -4,27 +4,41 @@
 
 Use only after checking session and website URLs. Avoid implying official CCC/Assembly endorsement.
 
+Official links:
+
+- Fediverse Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
+- Event: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
+
+## Mastodon / Deutsch — Assembly und Kritik gesucht
+
+Auf dem 40C3 gibt es eine Fediverse Assembly – einen Treffpunkt für Menschen, die offene soziale Netzwerke nutzen, entwickeln, erforschen oder betreiben. Im Umfeld der Assembly findet außerdem die Veranstaltung **„Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus“** statt.
+
+Ich arbeite an einer offenen Bestandsaufnahme zu Betrieb, Moderation, Tools, Finanzierung und demokratischer Kontrolle. Bevor daraus falsche Gewissheiten werden: Welche Annahmen sind falsch, welche Projekte fehlen, und wo klingt das nach Organisationsromantik? Ich freue mich besonders über Widerspruch und konkrete Erfahrungen. #fediverse #40c3
+
+Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
+Veranstaltung: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
+
 ## Mastodon / Deutsch — open question
 
 Das Fediverse soll eine echte Alternative für Millionen Menschen werden. Doch Instanzbetrieb, Moderation, Security, rechtliche Pflichten und die Finanzierung der Arbeit erledigen sich nicht durch offene Protokolle allein.
 
 Brauchen wir neue Organisationen – oder bessere Tools und mehr Zusammenarbeit mit bestehenden Projekten?
 
-Auf dem #40C3 würde ich gern sammeln, was wirklich fehlt. **Was belastet euch am stärksten? Und was darf auf keinen Fall zentralisiert werden?**
+Auf dem #40c3 würde ich gern sammeln, was wirklich fehlt. **Was belastet euch am stärksten? Und was darf auf keinen Fall zentralisiert werden?**
 
-#Fediverse #DigitalCommons
+#fediverse #DigitalCommons
 
 ## Mastodon / Deutsch — tools first
 
 Bevor wir eine neue Fediverse-Organisation gründen: Welche existierenden Open-Source-Projekte für Moderation, Backups, Security, Onboarding oder rechtliche Dokumentation brauchen eigentlich Leute, Tests oder Finanzierung?
 
-Ich suche konkrete Erfahrungsberichte, auch über gescheiterte Kooperationen. #40C3 #Fediverse
+Ich suche konkrete Erfahrungsberichte, auch über gescheiterte Kooperationen. #40c3 #fediverse
 
 ## Mastodon / English
 
 The Fediverse needs to be usable by millions without recreating a centralized platform. What is the real bottleneck for small instances: moderation, hosting, security, legal workload, sustainable funding or governance?
 
-What tools and organizations already work? What should never be centralized? Looking for counterexamples and practical experience at #40C3. #Fediverse #DigitalCommons
+What tools and organizations already work? What should never be centralized? Looking for counterexamples and practical experience at #40c3. #fediverse #DigitalCommons
 
 ## Matrix invitation / Deutsch
 
