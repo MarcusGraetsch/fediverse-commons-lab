@@ -1,4 +1,4 @@
-/* Offline-only notes. No fetch(), cookies, localStorage or analytics. */
+/* Offline-only notes. No network transfer, cookies, persistent browser storage or analytics. */
 (function(){
 "use strict";
 var form=document.getElementById("notes");if(!form)return;
