@@ -1,0 +1,13 @@
+{
+  "name": "fediverse-commons-lab-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static DE/EN 40C3 research preview; no server or analytics",
+  "scripts": {
+    "build": "eleventy",
+    "check": "node --check src/vendor/fediverse/commons-explorer.js && node --check src/vendor/fediverse/commons-interview.js"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "2.0.1"
+  }
+}
