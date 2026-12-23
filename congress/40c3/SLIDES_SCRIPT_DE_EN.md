@@ -1,5 +1,7 @@
 # Congress slide script — Model Citizens / Model Commons
 
+**Official event title as given by organizer (DE):** Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus. **EN sense:** A Fediverse for Millions — Without Concentrating Power or Enabling Authoritarianism. Slide 1 deliberately uses a shorter legible slogan; the session listing uses the exact title.
+
 **8-slide discussion version + 3-minute pitch.** This is the editorial source for the separately produced PPTX/PDF files. The binaries are in the user-held 40C3 ZIP; see [asset manifest](ASSET_IMPORT.md). They have **not** been silently uploaded to this repository. No official CCC affiliation.
 
 A slide should have one clear thought, generous breathing room, large type, source note where needed and one question the room can actually answer. Use the CC0 [40C3 color palette](https://events.ccc.de/congress/2026/infos/styleguide/) without copying CCC marks or distributing font files.
