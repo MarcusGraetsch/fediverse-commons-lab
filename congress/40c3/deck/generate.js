@@ -15,7 +15,8 @@ de:[
   {title:"Die schwierige Frage heißt Macht.",body:"Wer hat Root? Wer setzt die Regeln?\nWer finanziert die Arbeit? Und wer darf wieder gehen?",tag:"DEMOKRATIE IST MEHR ALS EIN ABSTIMMUNGSKNOPF"},
   {title:"Kleine Tests statt großer Satzung.",body:"01  Wissen & Restore-Übungen teilen\n02  Bezahlte Betriebsunterstützung testen\n03  Moderationshilfe mit lokaler Entscheidungshoheit",tag:"FREIWILLIG / REVERSIBEL / KRITISCH PRÜFBAR"},
   {title:"Was fehlt euch wirklich?",body:"Was kostet Zeit, Geld und Nerven?\nWelche vorhandenen Tools übersehen wir?\nWas darf niemals zentralisiert werden?",tag:"DAS IST KEINE REPRÄSENTATIVE UMFRAGE"},
-  {title:"Model Citizens → Model Commons?",body:"Noch keine fertige Antwort.\nBringt Erfahrung, gute Tools und Gegenargumente mit.",tag:"WORK IN PROGRESS · DISKUSSION ERWÜNSCHT",link:"github.com/MarcusGraetsch/fediverse-commons-lab"}
+  {title:"Model Citizens → Model Commons?",body:"Noch keine fertige Antwort.\nBringt Erfahrung, gute Tools und Gegenargumente mit.",tag:"WORK IN PROGRESS · DISKUSSION ERWÜNSCHT",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
+  {title:"Wie bleiben wir in Kontakt?",body:"@koinonikos@mastodon.social\n@berlinfediday@berlin.social\n#fediverse #40c3\nBerlin FediDay 2027: berlinfedi.day",tag:"NACH DEM WORKSHOP · FOLGT UNS IM FEDIVERSE",link:"events.ccc.de · working-notes.org/fediverse"}
 ],
 en:[
   {title:"A Fediverse for Millions.",accent:"No New Centers of Control.",body:"Open protocols are the beginning. They don't distribute responsibility on their own.",tag:"MODEL CITIZENS / MODEL COMMONS"},
@@ -25,7 +26,8 @@ en:[
   {title:"The difficult question is power.",body:"Who holds the admin keys? Who sets the rules?\nWho pays for the work? Who can leave?",tag:"DEMOCRACY NEEDS MORE THAN A VOTE BUTTON"},
   {title:"Small tests, not a grand constitution.",body:"01  Shared playbooks and restore drills\n02  Paid operations support\n03  Moderation help with local final authority",tag:"VOLUNTARY / REVERSIBLE / CRITICALLY TESTED"},
   {title:"What do you actually need?",body:"What eats your time, money and energy?\nWhich existing tools have we missed?\nWhat must never be centralized?",tag:"THIS IS NOT A REPRESENTATIVE SURVEY"},
-  {title:"Model Citizens → Model Commons?",body:"We don't have a finished answer.\nBring your experience, tools and objections.",tag:"WORK IN PROGRESS · DISCUSSION WELCOME",link:"github.com/MarcusGraetsch/fediverse-commons-lab"}
+  {title:"Model Citizens → Model Commons?",body:"We don't have a finished answer.\nBring your experience, tools and objections.",tag:"WORK IN PROGRESS · DISCUSSION WELCOME",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
+  {title:"How do we stay in touch?",body:"@koinonikos@mastodon.social\n@berlinfediday@berlin.social\n#fediverse #40c3\nBerlin FediDay 2027: berlinfedi.day",tag:"AFTER THE WORKSHOP · FOLLOW THE FEDIVERSE",link:"events.ccc.de · working-notes.org/fediverse"}
 ]};
 function create(lang,short){
  const pptx=new pptxgen();pptx.layout="LAYOUT_WIDE";pptx.author="Fediverse Commons Lab";pptx.subject="Independent open-ended 40C3 research discussion";pptx.title="Model Citizens / Model Commons";pptx.lang=lang==="de"?"de-DE":"en-US";pptx.theme={headFontFace:"Arial",bodyFontFace:"Arial",lang:pptx.lang};

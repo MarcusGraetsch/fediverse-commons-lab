@@ -18,6 +18,7 @@ A slide should have one clear thought, generous breathing room, large type, sour
 | 6 | **Drei kleine Tests statt einer großen Satzung.** | Playbooks und Sicherheitshilfe; bezahlte Betriebsunterstützung; Moderationshilfe. Freiwillig, begrenzt, mit Exit. |
 | 7 | **Was fehlt euch wirklich?** | Was kostet Zeit, Geld, Nerven? Welche vorhandenen Tools übersehen wir? Was muss lokal bleiben? |
 | 8 | **Model Citizens → Model Commons?** | Keine fertige Antwort. Sammeln wir die Probleme und arbeiten wir dann gemeinsam an Lösungen. WIP · Mitdiskutieren: GitHub. |
+| 9 | **Wie bleiben wir in Kontakt?** | `@koinonikos@mastodon.social` · `@berlinfediday@berlin.social` · `#fediverse #40c3` · Berlin FediDay 2027 |
 
 ## English – same 8-slide narrative
 
@@ -31,6 +32,7 @@ A slide should have one clear thought, generous breathing room, large type, sour
 | 6 | **Three small tests, not one grand constitution.** | Playbooks, paid ops support, moderation support — each optional and reversible. |
 | 7 | **What do you actually need?** | What's hardest? What already works? What must stay local? |
 | 8 | **Model Citizens → Model Commons?** | This is work in progress. Join the conversation, including if you disagree. |
+| 9 | **How do we stay in touch?** | `@koinonikos@mastodon.social` · `@berlinfediday@berlin.social` · `#fediverse #40c3` · Berlin FediDay 2027 |
 
 ## Three-minute lightning version
 
