@@ -51,7 +51,7 @@ Open `http://localhost:8080/fediverse/` or `/fediverse/en/`. The locally exporti
 - [Congress posts, interviews, possible session](congress/40c3/)
 - [Codex handoff](ops/CODEX_HANDOFF.md), [roadmap](docs/ROADMAP.md), [asset import plan](congress/40c3/ASSET_IMPORT.md)
 
-**What is not in GitHub yet:** Previously generated office binaries (editable PPTX/DOCX, PDFs) and the original full 68-record workbook. The user-held Congress ZIP exists outside GitHub; `ops/import_40c3_kit.sh` supports **curated import** on the VM. We will not quietly publish unreviewed private-person records or imply that unavailable binaries are already committed.
+**Original 40C3 files now in GitHub:** All 30 privacy-reviewed originals (including actual PPTX, PDFs, DOCX and the older source files) are under [`congress/40c3/originals/`](congress/40c3/originals/). [SHA-256 manifest](congress/40c3/ORIGINAL_ASSETS.md) confirms exact bytes. Only the unreviewed `research_atlas_v6_snapshot.xlsx` is held back because the public repo must not publish private operator / Impressum data without review. The previous ZIP and `ops/import_40c3_kit.sh` remain available for disaster recovery, but **do not re-import duplicates**.
 
 ## Research discipline / Wie wir arbeiten
 
