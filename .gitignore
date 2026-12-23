@@ -24,3 +24,6 @@ __pycache__/
 *_interview_export*.json
 *_survey_responses*.csv
 *_survey_responses*.json
+
+# Reproducible slide output; generated in CI as downloadable artifacts
+congress/40c3/deck/dist/
