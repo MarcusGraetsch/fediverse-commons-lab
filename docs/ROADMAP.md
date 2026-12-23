@@ -5,7 +5,7 @@
 - [x] Establish independent research repo and scope.
 - [x] Prepare an unregistered SoS concept and interview questions.
 - [x] Create draft bilingual static research pages (not published).
-- [ ] Review brief, invite critique from trusted Fediverse contacts. Drafts are prepared in `congress/40c3/OUTREACH.md`; publication and direct outreach still require a human decision.
+- [x] Prepare the brief as open inspiration for Congress conversations and later follow-up. No pre-Congress outreach deadline.
 - [ ] Confirm Assembly availability and register event if a time/space is available.
 - [ ] Transfer pre-generated ZIP to developer VM if the public asset bundle is needed.
 - [ ] Review and test website in a working-notes feature branch.
@@ -14,6 +14,7 @@
 
 ## After Congress (not guaranteed actions)
 
+- [ ] Review the brief with trusted Fediverse contacts and invite criticism when there is time.
 - [ ] Publish anonymized themes, objections and limitations after review.
 - [ ] Verify and deduplicate existing-service catalog; distinguish products from proposals.
 - [ ] Cross-check operator/legal roles before exposing public organization records.

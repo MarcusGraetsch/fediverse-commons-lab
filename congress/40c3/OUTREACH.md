@@ -1,5 +1,7 @@
 # 40C3 discussion posts and outreach (drafts, not published)
 
+These drafts are not a pre-Congress campaign obligation. They can serve as inspiration for conversations during the Congress or as a starting point for follow-up afterwards.
+
 **Organiser-selected German event title:** **Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus**. Shorter slide and website headlines are slogans, not the exact Hub title.
 
 Use only after checking session and website URLs. Avoid implying official CCC/Assembly endorsement.
