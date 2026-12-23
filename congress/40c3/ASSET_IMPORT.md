@@ -1,8 +1,8 @@
 # 40C3 source and binary asset import
 
-**User-held working archive:** `fediverse_congress_40c3_2026-12-23.zip` (created in the earlier conversation; not hosted in this GitHub repo yet).
+**Original archive is now imported:** 30 byte-verified source files and office binaries are at [`congress/40c3/originals/`](originals/), with checksums in [`ORIGINAL_ASSETS.md`](ORIGINAL_ASSETS.md). The unreviewed research workbook is intentionally not public.
 
-The archive contains editable PowerPoints, slide PDFs, an editable friend briefing (DOCX/PDF), German and English HTML drafts, a local interview tool, a non-collecting survey mockup, a research workbook, Markdown outreach text and build scripts.
+The original kit contains editable PowerPoints, slide PDFs, the DOCX/PDF briefing, German and English HTML drafts, a local interview tool, a non-collecting survey mockup, Markdown outreach text and generator scripts. All of these files are already in the repository under `originals/`. The unreviewed XLSX research workbook was not imported.
 
 ## Curated destination in this repo
 
@@ -17,7 +17,7 @@ The archive contains editable PowerPoints, slide PDFs, an editable friend briefi
 | `fediverse_interview_lokal.html` | **replaced by** `web/src/fediverse/interview` | New no-network version under review |
 | `fediverse_umfrage_prototyp.html` | Research-only prototype | No public submission until GDPR and security gate |
 
-The local importer in `ops/import_40c3_kit.sh` copies selected assets **only** after the archive has been transferred to the VM. It does not publish or push. A missing ZIP means **no binary assets have been imported**. Do not report the assets as committed until they exist in GitHub.
+The local importer in `ops/import_40c3_kit.sh` copies selected assets **only** after the archive has been transferred to the VM. It does not publish or push. The source ZIP need not be transferred for Codex to read the original slides and documents: they are committed in Git. Use the import script only when deliberately restoring from the archive, and avoid re-importing the raw XLSX.
 
 ## Quick transfer to the VM
 
