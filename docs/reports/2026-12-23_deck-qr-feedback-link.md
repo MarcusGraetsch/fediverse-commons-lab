@@ -23,6 +23,9 @@ This takes participants directly to the perspective selector and feedback/share 
 - `npm run build` successful.
 - Four editable PPTX variants regenerated.
 
-## Deployment dependency
+## Release status
 
-The QR target only works publicly once the Working-Notes Draft PR is merged and deployed to `www.working-notes.org`. The deployment instructions and the dirty canonical checkout were inspected; deployment remains a separate release step.
+Working-Notes PR #5 was merged and deployed to `www.working-notes.org`. The QR target,
+`/fediverse/` and `/fediverse/interview/` were checked successfully with HTTP 200.
+The remaining check is operational: scan the code from the actual presentation laptop
+and keep an offline fallback available.
