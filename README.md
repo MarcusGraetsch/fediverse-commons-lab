@@ -10,7 +10,7 @@ Vielleicht ist ein kooperativer Verbund hilfreich. Vielleicht ist es sinnvoller,
 
 We explore how independent Fediverse services could work better **without** giving up local autonomy. We do not assume that a new cooperative or legal entity is the answer.
 
-> **Work in progress · 23 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. There is no confirmed 40C3 session and no community mandate for an organization.
+> **Work in progress · 23 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. The related 40C3 event has a Hub page; there is no community mandate for an organization.
 
 ## Find your way in / Finde deinen Einstieg
 

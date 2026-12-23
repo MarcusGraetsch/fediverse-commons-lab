@@ -4,9 +4,10 @@
 
 **English translation (not necessarily the official Hub title):** A Fediverse for Millions — Without Concentrating Power or Enabling Authoritarianism
 
-**Status:** Organizer has chosen the event title and indicated the event is being created. Exact public Hub event URL, time and room have not been independently verified here. Independent research, not a CCC/Assembly endorsement.
+**Status:** The event has a public Hub page at the URL below. Time and room should still be checked in the official Hub before sharing. Independent research, not a CCC/Assembly endorsement.
 
 Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
+Event: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
 
 The shorter wording *„Ohne neue Zentralmacht“* may still appear as a slide slogan, but is **not the registered event title**.
 
