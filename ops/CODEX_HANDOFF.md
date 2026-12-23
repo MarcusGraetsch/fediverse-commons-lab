@@ -12,13 +12,13 @@
 - `congress/40c3/SESSION.md`
 - `web/src/fediverse/`, `web/src/css/commons-lab-v2.css` and `web/src/vendor/fediverse/``
 
-This repository started from a reviewed text-only draft. A larger offline **40C3 Congress Kit ZIP** with PPTX/PDF/DOCX, UI prototypes, original research atlas and build scripts was generated separately on 2026-12-23. **It is not automatically on the VM.** Transfer the ZIP through a user-controlled secure channel if it is needed; do not pretend to have it. Run `ops/import_40c3_kit.sh /path/to/fediverse_congress_40c3_2026-12-23.zip` locally and inspect the resulting diff before staging. The importer intentionally excludes the research workbook, any raw responses, contact data and auto-deployment.
+This repository started from a reviewed text-only draft. The **original Congress Kit is now committed** at `congress/40c3/originals/` (30 exact originals including PPTX, PDF and DOCX). See `congress/40c3/ORIGINAL_ASSETS.md` for hashes. No file transfer is required for these. The unreviewed XLSX operator atlas was intentionally withheld from this public repository. The import script remains as an emergency/recovery path, not a required setup step.
 
 ## Main tasks (in order)
 
 1. `git clone https://github.com/MarcusGraetsch/fediverse-commons-lab.git`, inspect the pending research-kit PR and work on **feature branches**, not `main`.
 2. Run Markdown/URL/HTML/CSS checks, review legal and sourcing claims, build a source-claim ledger with dates and evidence classes.
-3. When ZIP is transferred, import selected public Congress assets under `congress/40c3/kit/` and review binary provenance/licenses; do **not** automatically add the operator atlas.
+3. Review the already committed original Congress assets under `congress/40c3/originals/`; compare their quality and citations with the improved DE/EN source. Do not re-import duplicates or publish the withheld raw operator atlas.
 4. In `working-notes`, create a separate branch `feat/fediverse-commons`. Copy `web/src/fediverse/` into `src/fediverse/`, `web/src/css/commons-*.css` into `src/css/`, and `web/src/vendor/fediverse/` into `src/vendor/fediverse/`. Existing working-notes Eleventy already copies `src/css` and `src/vendor`; do not overwrite `.eleventy.js`. Check the actual Eleventy configuration and the final routes; `npm install && npm run build`.
 5. Add accessible local-only interview tool as a **separate, reviewed** page if appropriate. It must export a file on the user's own machine; no network submission by default. Explicit warning that notes may contain personal data, and no raw data in Git.
 6. Treat survey as **questionnaire/schema only** until controller, privacy notice, retention, EU-hosting/processing roles, rate limiting, backup and security review are complete. Compare Nextcloud Forms and LimeSurvey before any custom backend.
@@ -50,5 +50,5 @@ One reviewed PR in this repo containing the public Congress artifacts and source
 - The website is inspired by the 40C3 motto **Model Citizens**, connecting it to the open question of our shared models and institutions. Use the CC0 palette, no CCC logos or font file distribution, and no suggestion of endorsement.
 - Publicly name **Save Social** as an organization only; avoid individual founder identification across web copy, slide decks, research exports and office document metadata. Review the old research archive before import because earlier *internal* versions include individuals' names and imprint details.
 - Coordinate with the already scheduled 40C3 Assembly talk on **Model Institutions / +1**. Our proposed session is complementary and has not been booked.
-- Previous binaries (PPTX, PDFs, DOCX) are **still outside GitHub**, with exact transfer instructions in `congress/40c3/ASSET_IMPORT.md`. Don't say they are committed until they are. Generate preview screenshots and preserve a separate rollback path.
+- Original binaries (PPTX, PDFs, DOCX) are now **inside GitHub**, exactly byte-matched to the Congress archive. Verify `congress/40c3/ORIGINAL_ASSETS.md`; preserve them as reference artifacts while improving the public versions.
 - Standalone build: `cd web && npm install && npm run check && npm run build`. The real working-notes integration belongs in its own PR. A public survey still requires a separate legal and security go-live gate.
