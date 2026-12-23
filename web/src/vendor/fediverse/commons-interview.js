@@ -2,6 +2,7 @@
 (function(){
 "use strict";
 var form=document.getElementById("notes");if(!form)return;
+var download=document.getElementById("download");
 var select=document.getElementById("language"),status=document.getElementById("feedback");
 var t={
  de:{
@@ -17,10 +18,10 @@ var t={
 function language(v){if(v!=="en")v="de";document.documentElement.lang=v;select.value=v;Object.keys(t[v]).forEach(function(id){var el=document.getElementById(id);if(el)el.textContent=t[v][id]});status.textContent="";return v}
 select.addEventListener("change",function(){language(select.value)});
 var q=new URLSearchParams(location.search).get("lang");language(q||"de");
-form.addEventListener("submit",function(event){
- event.preventDefault();var loc=select.value;
+download.addEventListener("click",function(){
+ var loc=select.value;
  if(!form.elements.consent.checked){status.textContent=t[loc]["ask-consent"];form.elements.consent.focus();return}
- var out={schema:"fediverse-commons-interview-v1",language:loc,role:form.elements.role.value,questions:{}};
+ var out={schema:"fediverse-commons-interview-v1",language:loc,project:"Fediverse Commons Lab",contact:{name:"MarcusG",mastodon:"@koinonikos@mastodon.social",email:["marcus@c-base.org","marcus@working-notes.org"]},role:form.elements.role.value,questions:{}};
  ["problem","existing","missing","autonomy","objection","followup"].forEach(function(k){out.questions[k]=form.elements[k].value.trim()});
  var blob=new Blob([JSON.stringify(out,null,2)],{type:"application/json;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
  a.href=url;a.download="fediverse-interview-"+new Date().toISOString().slice(0,10)+".json";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},1000);status.textContent=t[loc]["done"];
