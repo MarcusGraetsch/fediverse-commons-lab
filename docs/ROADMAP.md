@@ -6,9 +6,9 @@
 - [x] Prepare an unregistered SoS concept and interview questions.
 - [x] Create draft bilingual static research pages (not published).
 - [x] Prepare the brief as open inspiration for Congress conversations and later follow-up. No pre-Congress outreach deadline.
-- [ ] Confirm Assembly availability and register event if a time/space is available.
+- [x] Confirm Assembly/event slot: 29 December 2026, 16:25–17:25, Fediverse Assembly stage. Recheck the Hub immediately before the event.
 - [ ] Transfer pre-generated ZIP to developer VM if the public asset bundle is needed.
-- [ ] Review and test website in a working-notes feature branch.
+- [x] Review and test website in a working-notes feature branch. Static build, route checks and the draft PR build pass; final browser check remains an on-site precaution.
 - [ ] Share short discussion posts without fabricated claims of affiliation or outcomes.
 - [ ] Record interviews only with informed agreement.
 - [x] Prepare a small Congress-ready checklist with the official Assembly/event links and privacy rules.
