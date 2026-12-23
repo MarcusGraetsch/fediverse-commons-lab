@@ -22,6 +22,7 @@ We explore how independent Fediverse services could work better **without** givi
 | Präsentation / Slides | [Folien-Drehbuch DE/EN](congress/40c3/SLIDES_SCRIPT_DE_EN.md) | [Slide script](congress/40c3/SLIDES_SCRIPT_DE_EN.md) |
 | Gespräch / Interview | [Interviewleitfaden](congress/40c3/INTERVIEWS.md) | [Interview guide](congress/40c3/INTERVIEWS.md) |
 | Website | [Zweisprachiger Prototyp](web/README.md) | [Bilingual prototype](web/README.md) |
+| Mastodon-Kampagne / Campaign messages | [Vorgefertigte Nachrichten](docs/MASTODON_MESSAGES.md) | [Copy-ready messages](docs/MASTODON_MESSAGES.md) |
 | Tools und Betreiber / Research data | [Öffentliche, kuratierte Datensätze](docs/research/data/README.md) | [Curated public datasets](docs/research/data/README.md) |
 
 ## Vier Wege durch die Website / Four ways to explore
