@@ -1,5 +1,7 @@
 # 40C3 discussion posts and outreach (drafts, not published)
 
+**Organiser-selected German event title:** **Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus**. Shorter slide and website headlines are slogans, not the exact Hub title.
+
 Use only after checking session and website URLs. Avoid implying official CCC/Assembly endorsement.
 
 ## Mastodon / Deutsch — open question
