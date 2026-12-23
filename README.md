@@ -1,5 +1,7 @@
 # Fediverse Commons Lab
 
+> **40C3 Congress Kit — original files imported.** All 30 byte-verified, public-safe originals (PPTX/PDF/DOCX and sources) are under [`congress/40c3/originals/`](congress/40c3/originals/). Start with **[`CODEX_START_HERE.md`](CODEX_START_HERE.md)** for clone and VM workflow. The improved bilingual website and research are on branch `feat/40c3-research-kit` ([draft PR #1](https://github.com/MarcusGraetsch/fediverse-commons-lab/pull/1)). The unreviewed full XLSX operator atlas was held back from this public repository.
+
 **Independent, open-ended research and prototyping for a more democratic, reliable, scalable Fediverse.**
 
 **Deutsch:** Wie kann das Fediverse Millionen Menschen erreichen, ohne neue zentralisierte Kontrolle zu schaffen? Was brauchen Instanzbetreiber:innen und Communities wirklich: bessere Software, bezahlte Moderation, gemeinsame Infrastruktur, rechtliche Unterstützung, Finanzierung oder neue Formen der Kooperation?
