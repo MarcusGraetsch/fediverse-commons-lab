@@ -1,0 +1,30 @@
+# Roadmap — decisions, not destiny
+
+## Before / during 40C3 (27–30 December 2026)
+
+- [x] Establish independent research repo and scope.
+- [x] Prepare an unregistered SoS concept and interview questions.
+- [x] Create draft bilingual static research pages (not published).
+- [ ] Review brief, invite critique from trusted Fediverse contacts.
+- [ ] Confirm Assembly availability and register event if a time/space is available.
+- [ ] Transfer pre-generated ZIP to developer VM if the public asset bundle is needed.
+- [ ] Review and test website in a working-notes feature branch.
+- [ ] Share short discussion posts without fabricated claims of affiliation or outcomes.
+- [ ] Record interviews only with informed agreement.
+
+## After Congress (not guaranteed actions)
+
+- [ ] Publish anonymized themes, objections and limitations after review.
+- [ ] Verify and deduplicate existing-service catalog; distinguish products from proposals.
+- [ ] Cross-check operator/legal roles before exposing public organization records.
+- [ ] Contact existing initiatives (including Save Social, European.Social and IFTAS) for factual validation and potential collaboration.
+- [ ] Run structured demand interviews with interested instance operators.
+- [ ] Compare three reversible pilot options: playbooks/peer support; paid ops helpdesk; moderation support.
+- [ ] Compare economic, governance, data-protection and exit implications **before** choosing legal form.
+- [ ] Obtain explicit community decisions for any shared service or funding arrangement.
+
+## Decision record format
+
+`date | question | options | evidence | dissent | participants/authority | outcome | revisit trigger`
+
+**No institutional decision is implied by a research issue or GitHub merge.**
