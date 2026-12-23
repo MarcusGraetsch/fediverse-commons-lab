@@ -1,44 +1,72 @@
 # Fediverse Commons Lab
 
-**Independent, open-ended research and prototyping for a more democratic, reliable, scalable Fediverse.**
+**Ein Fediverse für Millionen. Ohne neue Zentralmacht.**
 
-**Deutsch:** Wie kann das Fediverse Millionen Menschen erreichen, ohne neue zentralisierte Kontrolle zu schaffen? Was brauchen Instanzbetreiber:innen und Communities wirklich: bessere Software, bezahlte Moderation, gemeinsame Infrastruktur, rechtliche Unterstützung, Finanzierung oder neue Formen der Kooperation?
+*An open Fediverse for millions, without inventing another central gatekeeper.*
 
-**English:** How can the Fediverse serve millions without creating new concentrations of power? Which problems call for better tools, shared services, sustainable labor, legal support or cooperative governance?
+Wir erforschen gemeinsam, was unabhängige Fediverse-Instanzen brauchen, um langfristig gut zu funktionieren: Moderation, sicheren Betrieb, offene Tools, Finanzierung, rechtliche Unterstützung und echte demokratische Mitsprache.
 
-> **Status: exploratory research / community discussion.** This project is not affiliated with or speaking for the CCC, the 40C3 Fediverse Assembly, Save Social, European.Social or any Fediverse instance. No organizational form has been chosen. Nothing here is an official mandate from a community.
+Vielleicht ist ein kooperativer Verbund hilfreich. Vielleicht ist es sinnvoller, vorhandene Projekte zu unterstützen. Vielleicht braucht es beides – oder eine ganz andere Antwort. **Wir haben uns noch nicht entschieden.**
 
-## Research tracks
+We explore how independent Fediverse services could work better **without** giving up local autonomy. We do not assume that a new cooperative or legal entity is the answer.
 
-1. **Landscape and evidence:** institutions, instance operators, existing tools and services, verified public sources.
-2. **Democratic governance:** local autonomy, users' and workers' rights, accountability, exits and failure modes.
-3. **Operations and trust & safety:** infrastructure, moderation support, incident response, compliance and security.
-4. **Political economy:** cooperative models, financing, solidarity and sustainable paid work.
-5. **Community research:** structured interviews, voluntary surveys and transparent synthesis.
+> **Work in progress · 23 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. There is no confirmed 40C3 session and no community mandate for an organization.
 
-## 40C3, 27–30 December 2026
+## Find your way in / Finde deinen Einstieg
 
-The Congress materials are exploratory discussion aids, not an announced or confirmed session. See `congress/40c3/` on the working branch. The goal is to **map actual problems and existing solutions**, not pitch a predetermined cooperative.
+| | Deutsch | English |
+|---|---|---|
+| Überblick / Research overview | [Was wir bereits herausgefunden haben](docs/research/OVERVIEW_DE.md) | [What we have learned](docs/research/OVERVIEW_EN.md) |
+| 40C3-Kurzbrief / Quick briefing | [Kurzbrief DE](congress/40c3/FRIEND_BRIEF_DE_EN.md#deutsch--was-ich-gern-mit-euch-diskutieren-würde) | [Quick brief EN](congress/40c3/FRIEND_BRIEF_DE_EN.md#english--what-wed-like-to-discuss) |
+| Session-Skizze / Session proposal | [DE/EN Ablauf](congress/40c3/SESSION.md) | [DE/EN format](congress/40c3/SESSION.md) |
+| Präsentation / Slides | [Folien-Drehbuch DE/EN](congress/40c3/SLIDES_SCRIPT_DE_EN.md) | [Slide script](congress/40c3/SLIDES_SCRIPT_DE_EN.md) |
+| Gespräch / Interview | [Interviewleitfaden](congress/40c3/INTERVIEWS.md) | [Interview guide](congress/40c3/INTERVIEWS.md) |
+| Website | [Zweisprachiger Prototyp](web/README.md) | [Bilingual prototype](web/README.md) |
+| Tools und Betreiber / Research data | [Öffentliche, kuratierte Datensätze](docs/research/data/README.md) | [Curated public datasets](docs/research/data/README.md) |
 
-Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
+## Vier Wege durch die Website / Four ways to explore
 
-## Public website
+The website prototype is designed for different visitors: **instance operators, moderators, tool developers and Fediverse users**. Their guided paths offer different questions and lead into shared evidence and open discussions. No tracking, cookies, registration or survey server is involved.
 
-Publication is planned as a separate, reviewed change to [working-notes](https://github.com/MarcusGraetsch/working-notes), an Eleventy/11ty website. This repository owns the research and prototype source. **No live survey or website deployment is implied.**
+Website source: `web/src/fediverse/` and `web/src/vendor/fediverse/`. For a standalone preview:
 
-## Research integrity and privacy
+```bash
+cd web
+npm install
+npm run check
+npm run build
+npx @11ty/eleventy --serve
+```
 
-- Evidence classes: **A** verified primary-source statement, **B** supported secondary evidence, **C** hypothesis/interpretation, **D** unresolved.
-- A public organization's description is evidence of what it says, **not** independent proof of effectiveness.
-- Do not commit raw interviews, private identifiers, contact details, server credentials, private API keys, or sensitive infrastructure topology.
-- Consent before taking interview notes; publication of attributable quotes requires explicit approval.
-- A prototype form is **not** a public survey. Hosting, data protection, retention and security require separate review.
-- Keep hypotheses, facts, institutional preferences and community decisions clearly distinct.
+Open `http://localhost:8080/fediverse/` or `/fediverse/en/`. The locally exporting interview notepad is at `/fediverse/interview/`.
 
-## How to collaborate
+**Publishing to [working-notes.org](https://www.working-notes.org/) will be a separate reviewed PR** to [MarcusGraetsch/working-notes](https://github.com/MarcusGraetsch/working-notes). Nothing has been deployed to that site yet.
 
-Start by opening a GitHub issue with a source-backed finding, a concrete operator need, a relevant existing tool, or a falsifiable counterargument. Criticism and alternatives are welcome. We do not assume a German eG is the right answer.
+## What is actually in this repository?
 
-## Licensing
+- [Research questions, cases and evidence limits](docs/research/CONTEXT.md)
+- [Data-protection and publishing rules](docs/research/PUBLICATION_AND_PRIVACY.md)
+- [17 selected service/project leads](docs/research/data/service_catalog_v6_review.csv), with source links and unresolved questions
+- [Selected organizational operator examples](docs/research/data/organizational_operator_examples.csv) — deliberately no private addresses
+- [Congress posts, interviews, possible session](congress/40c3/)
+- [Codex handoff](ops/CODEX_HANDOFF.md), [roadmap](docs/ROADMAP.md), [asset import plan](congress/40c3/ASSET_IMPORT.md)
 
-**Proposed, pending review:** written material CC BY-SA 4.0; original code MIT. Third-party assets and fonts retain their own licenses. Do not copy CCC logos or font files here without checking their terms.
+**What is not in GitHub yet:** Previously generated office binaries (editable PPTX/DOCX, PDFs) and the original full 68-record workbook. The user-held Congress ZIP exists outside GitHub; `ops/import_40c3_kit.sh` supports **curated import** on the VM. We will not quietly publish unreviewed private-person records or imply that unavailable binaries are already committed.
+
+## Research discipline / Wie wir arbeiten
+
+**A** directly checked primary-source statement; **B** supported secondary evidence; **C** hypothesis; **D** unresolved. We distinguish what a source **says** from what is **actually proven to work**. A voluntary Congress discussion is not a representative survey. No legal conclusions are final without the concrete operational model. No raw interviews, identifying incident reports or credentials belong in this public repository.
+
+## Want to challenge us? / Lust auf Widerspruch?
+
+[Open issues](https://github.com/MarcusGraetsch/fediverse-commons-lab/issues) are for actual problems, existing solutions, source corrections and counterarguments. Feel free to say that an idea is unnecessary or technically flawed — that is useful research. Please do not put private personal data or confidential moderation incidents in public issues.
+
+**Our recurring question / Unsere wiederkehrende Frage:**
+
+*What should we build together — and what must remain decentralized?*
+
+*Was sollten wir gemeinsam lösen – und was muss unbedingt dezentral bleiben?*
+
+## License and design
+
+Research writing: **proposed** CC BY-SA 4.0, code: **proposed** MIT, pending review and explicit license files. The website uses the [40C3 Model Citizens CC0 styleguide's](https://events.ccc.de/congress/2026/infos/styleguide/) color palette as an inspiration. No CCC logos or font files are copied. The project is not affiliated with the CCC.
