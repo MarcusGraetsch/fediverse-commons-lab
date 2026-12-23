@@ -12,6 +12,7 @@ Diese Liste ist für Gespräche vor Ort gedacht. Sie ist kein zusätzlicher Arbe
 - Repository und Issues: https://github.com/MarcusGraetsch/fediverse-commons-lab
 - Mastodon-Nachrichten: `docs/MASTODON_MESSAGES.md`
 - Nach-dem-Workshop-Karte: `congress/40c3/AFTER_SESSION_CARD.md`
+- Ablaufzettel für den Tag: `congress/40c3/LIVE_RUN_SHEET.md`
 - Kontakt danach: `@koinonikos@mastodon.social`, `#fediverse`, `#40c3`
 - Berlin FediDay auf Mastodon: `@berlinfediday@berlin.social`
 - Offener FediDay-Mailverteiler: https://coredump.buug.de/cgi-bin/mailman/listinfo/fedi-day
