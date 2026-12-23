@@ -1,0 +1,11 @@
+{
+  "version": "0.1-draft", "status": "not-live", "non_representative": true,
+  "questions": [
+    {"id":"role","type":"multi","de":"Welche Rolle(n) hast du im Fediverse?","en":"What role(s) do you have in the Fediverse?","options":["user","admin","moderator","developer","community","institution","other"]},
+    {"id":"challenge","type":"single","de":"Was ist derzeit das größte Hindernis?","en":"What is the biggest blocker right now?","options":["onboarding","moderation","operations","security","legal","funding","governance","interoperability","other"]},
+    {"id":"service","type":"multi","de":"Welche gemeinsame Unterstützung wäre nützlich?","en":"Which shared services would be useful?","options":["playbooks","training","incident","spam","hosting","moderation_support","legal_templates","funding","none"]},
+    {"id":"autonomy","type":"multi","de":"Welche Entscheidungen müssen lokal bleiben?","en":"Which powers must remain local?","options":["community_rules","moderation","domain_blocks","admin_credentials","data_exports","provider_choice","other"]},
+    {"id":"existing","type":"text","de":"Welche bestehenden Projekte sollten wir unterstützen statt ersetzen?","en":"Which existing projects should we support rather than replace?"},
+    {"id":"pilot","type":"single","de":"Welcher Versuch wäre sinnvoll?","en":"Which pilot would be useful?","options":["playbooks","shared_ops_helpdesk","moderation_assistance","none","unsure"]}
+  ]
+}
