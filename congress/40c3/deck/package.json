@@ -1,0 +1,16 @@
+{
+  "name": "fediverse-commons-deck",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reproducible bilingual slide source; no official CCC marks or font files",
+  "scripts": {
+    "build": "node generate.js",
+    "check": "node --check generate.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

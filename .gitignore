@@ -1,0 +1,29 @@
+# Local/private research data must never be committed
+.private/
+private/
+secrets/
+raw-interviews/
+raw-surveys/
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+*.log
+
+# Build/runtime
+node_modules/
+_site/
+dist/
+.cache/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Data exports collected from people
+*_interview_export*.json
+*_survey_responses*.csv
+*_survey_responses*.json
+
+# Reproducible slide output; generated in CI as downloadable artifacts
+congress/40c3/deck/dist/

@@ -1,0 +1,40 @@
+name: Check bilingual research preview
+on:
+  pull_request:
+    paths:
+      - "web/**"
+      - ".github/workflows/validate-web.yml"
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install local preview dependencies
+        working-directory: web
+        run: npm install --no-audit --no-fund
+      - name: Check JavaScript
+        working-directory: web
+        run: npm run check
+      - name: Build German and English pages
+        working-directory: web
+        run: npm run build
+      - name: Check expected output exists
+        run: |
+          test -s web/_site/fediverse/index.html
+          test -s web/_site/fediverse/en/index.html
+          test -s web/_site/fediverse/interview/index.html
+          test -s web/_site/css/commons-lab-v2.css
+          test -s web/_site/vendor/fediverse/commons-explorer.js
+      - name: Verify that no form posts data
+        run: |
+          if grep -RniE '(<form[^>]*action=|fetch\(|XMLHttpRequest\(|localStorage\.)' web/src/fediverse web/src/vendor/fediverse; then
+            echo 'Unexpected form submission, network call, or persistent browser storage'
+            exit 1
+          fi
+          echo 'Static-only review passed'

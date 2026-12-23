@@ -1,0 +1,27 @@
+# Static research preview (DE / EN)
+
+This is the **public, non-collecting** frontend prototype for working-notes.org. It runs locally without a backend, cookies, analytics or remote fonts.
+
+## Run locally
+
+```bash
+cd web
+npm install
+npm run check
+npm run build
+npx @11ty/eleventy --serve
+```
+
+Open `http://localhost:8080/fediverse/` and `http://localhost:8080/fediverse/en/`. The standalone **interview notepad** lives at `/fediverse/interview/` and exports a file on the user's own device. It is not a survey; no answers are transmitted.
+
+## Integration into working-notes
+
+The existing working-notes repo already uses 11ty and copies `src/css` and `src/vendor` through to the output. On a **separate working-notes feature branch**, copy:
+
+- `web/src/fediverse/*` → `working-notes/src/fediverse/*`
+- `web/src/css/commons-*.css` → `working-notes/src/css/`
+- `web/src/vendor/fediverse/*` → `working-notes/src/vendor/fediverse/`
+
+Do not copy the temporary `web/.eleventy.js` or `web/package.json` over the real project's configuration. Verify routes and `npm run build` in the actual working-notes repo.
+
+**Do not publish** before content, accessibility, data protection and the named responsible site's approval have been reviewed. The role explorer is client-side and stateless; the interview tool uses only in-memory fields and explicitly triggered local JSON export. Do not invent a survey backend.
