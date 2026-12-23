@@ -1,0 +1,10 @@
+id,claim,category,source_url,last_checked,limitation
+CCC-001,"40C3 takes place 27–30 December 2026",A,https://www.ccc.de/en/updates/2026/40c3-model-citizens,2026-12-23,"Date and venue only; no session booked"
+CCC-002,"Fediverse Assembly welcomes workshops talks discussions and new cooperation",A,https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/,2026-12-23,"Assembly invitation not a scheduled slot"
+CCC-003,"SoS can be created through Hub; duplicate event categories removed for 2026",A,https://events.ccc.de/en/2026/12/22/40c3-self-organized-sessions/,2026-12-23,"Room availability changes"
+CCC-004,"40C3 style palette is CC0; fonts have separate licenses",A,https://events.ccc.de/congress/2026/infos/styleguide/,2026-12-23,"This kit does not redistribute fonts or logos"
+FEDI-001,"IFTAS publishes 2026 operations report",A,https://about.iftas.org/2026/10/15/2026-social-web-operations-report/,2026-12-23,"Survey data not a census"
+FEDI-002,"CHATONS has common charter for autonomous hosts",A,https://www.chatons.org/en/charte,2026-12-23,"Governance practices require interviews"
+FEDI-003,"Shared ops helpdesk would reduce admin burden",C,,2026-12-23,"Not empirically tested"
+FEDI-004,"A new cooperative is needed",D,,2026-12-23,"Open question not a conclusion"
+FEDI-005,"Operator atlas V6 documents 68 cases or candidates",A,local:data/research_atlas_v6_snapshot.xlsx,2026-12-23,"Internal research sample; neither a census nor validated for publication"
