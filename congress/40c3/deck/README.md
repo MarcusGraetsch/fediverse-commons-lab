@@ -16,4 +16,8 @@ Visual tone: 40C3 Model Citizens' CC0 palette, original geometric elements, syst
 
 Each slide is a **discussion prompt**, not a claim that a cooperative is already planned. Work in progress, criticism welcome. Source statements must be checked before public use.
 
+The final contact slide includes a QR code to `https://working-notes.org/fediverse/#paths`.
+Check it once on the presentation laptop and once on a phone before the session; keep the
+offline deck and the printed links as fallback.
+
 If generating on a VM, verify all slides at projector scale; no overlap, clipping, invisible color contrast, or misleading speaker attribution.

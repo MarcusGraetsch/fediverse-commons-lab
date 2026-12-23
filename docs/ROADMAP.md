@@ -9,6 +9,7 @@
 - [x] Confirm Assembly/event slot: 29 December 2026, 16:25–17:25, Fediverse Assembly stage. Recheck the Hub immediately before the event.
 - [ ] Transfer pre-generated ZIP to developer VM if the public asset bundle is needed.
 - [x] Review and test website in a working-notes feature branch. Static build, route checks and the draft PR build pass; final browser check remains an on-site precaution.
+- [x] Prepare the live run sheet for the workshop, QR handoff and privacy-safe follow-up.
 - [ ] Share short discussion posts without fabricated claims of affiliation or outcomes.
 - [ ] Record interviews only with informed agreement.
 - [x] Prepare a small Congress-ready checklist with the official Assembly/event links and privacy rules.
