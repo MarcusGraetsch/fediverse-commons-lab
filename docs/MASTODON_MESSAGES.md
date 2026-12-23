@@ -44,6 +44,12 @@ Die Texte sind Vorschläge. Vor dem Posten bitte den Ton, den eigenen Bezug und 
 >
 > https://working-notes.org/fediverse/interview/
 
+## 8. Kontakt nach dem Congress und Berlin FediDay
+
+> Nach dem 40C3 bleiben wir über das Fediverse in Kontakt: folgt @koinonikos@mastodon.social und nutzt #fediverse #40c3 für Fragen, Erfahrungen und Nachbereitung. Wer den nächsten persönlichen Treffpunkt mitgestalten möchte: Auf dem 40C3 gibt es einen Roundtable zum Berlin FediDay 2027. #fediverse
+>
+> https://events.ccc.de/congress/2026/hub/de/event/aller-guten-dinge-sind-vier-berlin-fediday-2027-needs-you/
+
 ## Hinweise
 
 - Die Assembly-Seite ist der aktuelle Einstieg für Beschreibung und Programm.

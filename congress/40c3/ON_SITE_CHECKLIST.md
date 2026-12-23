@@ -11,6 +11,8 @@ Diese Liste ist für Gespräche vor Ort gedacht. Sie ist kein zusätzlicher Arbe
 - Interview-Notizbuch: https://working-notes.org/fediverse/interview/
 - Repository und Issues: https://github.com/MarcusGraetsch/fediverse-commons-lab
 - Mastodon-Nachrichten: `docs/MASTODON_MESSAGES.md`
+- Kontakt danach: `@koinonikos@mastodon.social`, `#fediverse`, `#40c3`
+- Berlin FediDay 2027 Roundtable: https://events.ccc.de/congress/2026/hub/de/event/aller-guten-dinge-sind-vier-berlin-fediday-2027-needs-you/
 
 ## Drei Fragen, die reichen
 
