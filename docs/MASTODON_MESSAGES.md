@@ -50,6 +50,8 @@ Die Texte sind Vorschläge. Vor dem Posten bitte den Ton, den eigenen Bezug und 
 >
 > https://events.ccc.de/congress/2026/hub/de/event/aller-guten-dinge-sind-vier-berlin-fediday-2027-needs-you/
 
+Der offizielle Berlin-FediDay-Account ist `@berlinfediday@berlin.social`. Zusätzlich gibt es einen offenen FediDay-Mailverteiler: https://coredump.buug.de/cgi-bin/mailman/listinfo/fedi-day
+
 ## Hinweise
 
 - Die Assembly-Seite ist der aktuelle Einstieg für Beschreibung und Programm.
