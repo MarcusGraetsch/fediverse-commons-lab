@@ -1,0 +1,44 @@
+name: Build editable Congress slides (DE / EN)
+on:
+  pull_request:
+    paths:
+      - "congress/40c3/deck/**"
+      - ".github/workflows/build-congress-decks.yml"
+  workflow_dispatch:
+jobs:
+  decks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install deck generator
+        working-directory: congress/40c3/deck
+        run: npm install --no-audit --no-fund
+      - name: Syntax check and build four PowerPoints
+        working-directory: congress/40c3/deck
+        run: |
+          npm run check
+          npm run build
+      - name: Check expected PPTX outputs
+        run: |
+          test -s congress/40c3/deck/dist/fediverse_model_commons_de_discussion.pptx
+          test -s congress/40c3/deck/dist/fediverse_model_commons_en_discussion.pptx
+          test -s congress/40c3/deck/dist/fediverse_model_commons_de_lightning.pptx
+          test -s congress/40c3/deck/dist/fediverse_model_commons_en_lightning.pptx
+      - name: Export to PDF if LibreOffice is installed
+        shell: bash
+        run: |
+          if command -v libreoffice >/dev/null 2>&1; then
+            libreoffice -env:UserInstallation=file:///tmp/lo-fediverse-build --headless --convert-to pdf --outdir congress/40c3/deck/dist congress/40c3/deck/dist/*.pptx
+          else
+            echo "LibreOffice is not installed; PPTX files are still available"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fediverse-commons-40c3-de-en-decks
+          path: congress/40c3/deck/dist/
+          retention-days: 30
