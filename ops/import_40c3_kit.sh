@@ -30,10 +30,15 @@ for p in \
  docs/fediverse_briefing_freund.docx \
  docs/40c3_session_de_en.md \
  docs/forschung_ethik_und_evidenz.md \
+ docs/zeitplan_40c3.md \
  content/mastodon_posts_de_en.md \
  content/interviewleitfaden.md \
  content/matrix_einladungen_de_en.md \
  content/survey_questions_de_en.json \
+ ops/create_deck.js \
+ ops/create_lightning.js \
+ ops/create_briefing_doc.py \
+ ops/umfrage_plattform_entscheidung.md \
  slides/fediverse_40c3_kurzpraesentation.pptx \
  slides/fediverse_40c3_kurzpraesentation.pdf \
  slides/fediverse_40c3_blitzpitch_3min.pptx \
