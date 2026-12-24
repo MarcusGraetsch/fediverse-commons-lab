@@ -62,14 +62,15 @@ Keine KI-generierten Fediverse-Kosmosbilder einbauen. Die vorhandene geometrisch
 - IFTAS-Zeitreihe zur Moderationsabdeckung.
 - IFTAS-Rollenverteilung mit einem sichtbaren Hinweis auf die Stichprobe.
 
-Beide Grafiken sollten erst nach einer kurzen Sichtprüfung der PDF-Seiten und der genauen Tabellenwerte gebaut werden. Bis dahin bleibt die aktuelle Präsentation textbasiert und QR-fähig.
+Die beiden Diagramme wurden aus den berichteten Tabellenwerten neu gezeichnet. Sie liegen als eigene SVG-Dateien unter `web/src/img/fediverse/`, enthalten Quelle und Stichprobenhinweis und werden auf der Website sowie in den vier aktuellen PPTX-Dateien verwendet.
 
 ## Validierung
 
 - Aktive Texte und Quellen auf widersprüchliche Veröffentlichungs- oder Statusangaben durchsucht.
 - Working-Notes-Integration und Live-Website-Status gegen die aktuelle Projektlage abgeglichen.
 - IFTAS-, Mastodon- und EUR-Lex-Quellen für mögliche Zahlen und Grenzen geprüft.
+- SVGs visuell geprüft; Website- und PPTX-Build erfolgreich.
 
 ## Nächster sinnvoller Schritt
 
-Zuerst die beiden IFTAS-Grafiken als Entwurf in einer separaten Datei bauen und mit den Originalseiten vergleichen. Erst danach entscheiden wir, ob sie in Präsentation und Website gehören.
+Offen bleibt nur die inhaltliche Rückmeldung aus dem Workshop: Sind diese beiden Diagramme verständlich und hilfreich, oder lenken sie vom Gespräch ab?
