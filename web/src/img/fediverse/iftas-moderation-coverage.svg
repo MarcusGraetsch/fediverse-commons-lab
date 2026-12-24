@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">Moderationsabdeckung in der IFTAS-Stichprobe, 2023 bis 2026</title>
+  <desc id="desc">Gestapelte Balken zeigen den Anteil der befragten Dienste nach täglicher Abdeckung: bis zu acht Stunden, acht bis sechzehn Stunden, sechzehn bis dreiundzwanzig Stunden und rund um die Uhr.</desc>
+  <rect width="1100" height="650" fill="#031202"/>
+  <text x="60" y="58" fill="#dfeed5" font-family="Arial,sans-serif" font-size="28" font-weight="700">Moderationsabdeckung pro Tag</text>
+  <text x="60" y="91" fill="#aac3a4" font-family="Arial,sans-serif" font-size="17">IFTAS Social Web Operations / Needs Assessment · Anteil der Befragten</text>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#aac3a4">
+    <text x="54" y="150">100%</text><text x="54" y="250">75%</text><text x="54" y="350">50%</text><text x="54" y="450">25%</text><text x="62" y="550">0%</text>
+  </g>
+  <g stroke="#365537" stroke-width="1"><path d="M110 145H1010M110 245H1010M110 345H1010M110 445H1010M110 545H1010"/></g>
+  <g>
+    <rect x="190" y="476.6" width="120" height="68.4" fill="#eb5d9d"/><rect x="190" y="386.6" width="120" height="90" fill="#f28931"/><rect x="190" y="268.6" width="120" height="118" fill="#13aea3"/><rect x="190" y="145" width="120" height="123.6" fill="#75b54b"/>
+    <rect x="420" y="471.8" width="120" height="73.2" fill="#eb5d9d"/><rect x="420" y="409" width="120" height="62.8" fill="#f28931"/><rect x="420" y="294.2" width="120" height="114.8" fill="#13aea3"/><rect x="420" y="144.6" width="120" height="149.6" fill="#75b54b"/>
+    <rect x="650" y="477.8" width="120" height="67.2" fill="#eb5d9d"/><rect x="650" y="442.2" width="120" height="35.6" fill="#f28931"/><rect x="650" y="304.2" width="120" height="138" fill="#13aea3"/><rect x="650" y="145" width="120" height="159.2" fill="#75b54b"/>
+    <rect x="880" y="517.8" width="120" height="27.2" fill="#eb5d9d"/><rect x="880" y="443.4" width="120" height="74.4" fill="#f28931"/><rect x="880" y="341.8" width="120" height="101.6" fill="#13aea3"/><rect x="880" y="145" width="120" height="196.8" fill="#75b54b"/>
+  </g>
+  <g fill="#dfeed5" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle"><text x="250" y="585">2023</text><text x="480" y="585">2024</text><text x="710" y="585">2025</text><text x="940" y="585">2026</text></g>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#dfeed5"><rect x="150" y="610" width="15" height="15" fill="#75b54b"/><text x="173" y="623">bis 8 Std.</text><rect x="310" y="610" width="15" height="15" fill="#13aea3"/><text x="333" y="623">8–16 Std.</text><rect x="470" y="610" width="15" height="15" fill="#f28931"/><text x="493" y="623">16–23 Std.</text><rect x="650" y="610" width="15" height="15" fill="#eb5d9d"/><text x="673" y="623">24 Std.</text></g>
+</svg>

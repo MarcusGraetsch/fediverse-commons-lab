@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">Anzahl verbundener Betriebsrollen in der IFTAS-Stichprobe 2026</title>
+  <desc id="desc">Ein Balkendiagramm zeigt: 35,3 Prozent mit einer Rolle, 18,8 Prozent mit zwei Rollen, 13,5 Prozent mit drei Rollen und 32,4 Prozent mit allen vier Rollen.</desc>
+  <rect width="1100" height="650" fill="#031202"/>
+  <text x="60" y="58" fill="#dfeed5" font-family="Arial,sans-serif" font-size="28" font-weight="700">Wie viele Rollen liegen bei einer Person?</text>
+  <text x="60" y="91" fill="#aac3a4" font-family="Arial,sans-serif" font-size="17">IFTAS-Stichprobe 2026 · Systembetrieb, Moderation, Community, Recht/Compliance</text>
+  <g stroke="#365537" stroke-width="1"><path d="M120 145H1010M120 245H1010M120 345H1010M120 445H1010M120 545H1010"/></g>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#aac3a4"><text x="64" y="150">40%</text><text x="64" y="250">30%</text><text x="64" y="350">20%</text><text x="64" y="450">10%</text><text x="72" y="550">0%</text></g>
+  <g fill="#13aea3"><rect x="190" y="192" width="145" height="353"/><rect x="400" y="357" width="145" height="188"/><rect x="610" y="410" width="145" height="135"/><rect x="820" y="221" width="145" height="324"/></g>
+  <g fill="#dfeed5" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle"><text x="262" y="175">35,3%</text><text x="472" y="340">18,8%</text><text x="682" y="393">13,5%</text><text x="892" y="204">32,4%</text><text x="262" y="585">1 Rolle</text><text x="472" y="585">2 Rollen</text><text x="682" y="585">3 Rollen</text><text x="892" y="585">4 Rollen</text></g>
+</svg>

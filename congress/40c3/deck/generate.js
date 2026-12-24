@@ -10,7 +10,7 @@ fs.mkdirSync(OUT, {recursive:true});
 const C={bg:"031202",ink:"DFEED5",green:"75B54B",cyan:"13AEA3",pink:"EB5D9D",orange:"F28931",panel:"0D2912",line:"365537"};
 const source = {
 de:[
-  {title:"Fediverse für Millionen.",accent:"Ohne neue Zentralmacht.",body:"Offene Protokolle sind der Anfang. Verantwortung verteilt sich nicht von selbst.",tag:"MODEL CITIZENS / MODEL COMMONS"},
+  {title:"Fediverse für Millionen.",accent:"Ohne neue Zentralisierung von Macht.",body:"Offene Protokolle sind der Anfang. Verantwortung verteilt sich nicht von selbst.",tag:"MODEL CITIZENS / MODEL COMMONS"},
   {title:"Es hängt zu viel an zu wenigen.",body:"Updates. Moderation. Sicherheit. Beschwerden. Verwaltung. Und dann noch ein Wochenende.",tag:"DIE ARBEIT"},
   {title:"Verschiedene Probleme brauchen verschiedene Arbeit.",body:"Manches braucht besseren Code.\nAnderes braucht Zeit, Geld, Governance oder gemeinsame Regeln.",tag:"VERSCHIEDENE PROBLEME / VERSCHIEDENE ANTWORTEN"},
   {title:"Es gibt schon ziemlich viel.",body:"CHATONS · IFTAS · Social.coop · CoSocial\nMay First · Newsmast · FediHosting\nSave Social · European.Social",tag:"BITTE NICHT ALLES DOPPELT BAUEN"},
@@ -53,6 +53,22 @@ async function create(lang,short){
   }
   slide.addText("FEDIVERSE COMMONS LAB / WIP / NOT OFFICIAL 40C3 MATERIAL",{x:.70,y:7.13,w:10.8,h:.17,fontSize:9,color:"86A38A",margin:0});
   slide.addText(String(i+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0"),{x:11.4,y:7.06,w:1.1,h:.23,align:"right",fontSize:10,color:C.orange,margin:0});
+ }
+ const charts=lang==="de"?[
+  {file:"iftas-moderation-coverage.svg",title:"Was die IFTAS-Daten zeigen",note:"Freiwillige Stichprobe · kein Zensus des Fediverse · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"},
+  {file:"iftas-roles-2026.svg",title:"Mehrere Aufgaben liegen bei denselben Personen",note:"Freiwillige Stichprobe · kein Maß für jede Instanz · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"}
+ ]:[
+  {file:"iftas-moderation-coverage.svg",title:"What the IFTAS data shows",note:"Voluntary sample · not a census of the Fediverse · Source: IFTAS Social Web Operations / Needs Assessment 2026"},
+  {file:"iftas-roles-2026.svg",title:"Several jobs sit with the same people",note:"Voluntary sample · not a measure of every instance · Source: IFTAS Social Web Operations / Needs Assessment 2026"}
+ ];
+ for(const chart of charts){
+  const slide=pptx.addSlide();slide.background={color:C.bg};
+  slide.addShape(pptx.ShapeType.rect,{x:0,y:0,w:13.33,h:.11,line:{color:C.green},fill:{color:C.green}});
+  slide.addText("06 / EVIDENCE WITH LIMITS",{x:.68,y:.48,w:11.2,h:.36,fontSize:13,fontFace:"Arial",bold:true,color:C.cyan,margin:0,tracking:1});
+  slide.addText(chart.title,{x:.69,y:.95,w:11.4,h:.55,fontFace:"Arial",fontSize:28,bold:true,color:C.ink,margin:0});
+  slide.addImage({path:path.resolve(__dirname,"../../../web/src/img/fediverse",chart.file),x:.68,y:1.62,w:11.95,h:5.0});
+  slide.addText(chart.note,{x:.70,y:6.78,w:11.6,h:.28,fontFace:"Arial",fontSize:11,color:"AAC3A4",margin:0});
+  slide.addText("FEDIVERSE COMMONS LAB / WIP / NOT OFFICIAL 40C3 MATERIAL",{x:.70,y:7.13,w:10.8,h:.17,fontSize:9,color:"86A38A",margin:0});
  }
  const name="fediverse_model_commons_"+lang+(short?"_lightning":"_discussion")+".pptx";
  return pptx.writeFile({fileName:path.join(OUT,name)});

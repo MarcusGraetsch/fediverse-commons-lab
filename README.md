@@ -1,6 +1,6 @@
 # Fediverse Commons Lab
 
-**Ein Fediverse für Millionen. Ohne neue Zentralmacht.**
+**Ein Fediverse für Millionen. Ohne neue Zentralisierung von Macht.**
 
 *An open Fediverse for millions, without inventing another central gatekeeper.*
 

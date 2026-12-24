@@ -10,7 +10,7 @@ A slide should have one clear thought, generous breathing room, large type, sour
 
 | # | Headline | Short copy / speaking note |
 |---|---|---|
-| 1 | **Fediverse für Millionen. Ohne neue Zentralmacht.** | Die Infrastruktur ist offen. Die Verantwortung verteilt sich nicht von selbst. |
+| 1 | **Fediverse für Millionen. Ohne neue Zentralisierung von Macht.** | Die Infrastruktur ist offen. Die Verantwortung verteilt sich nicht von selbst. |
 | 2 | **Es hängt zu viel an zu wenigen.** | Betrieb, Moderation, DSGVO/DSA, Erreichbarkeit, Rechnungen, Burnout. Wer hat damit Erfahrungen? |
 | 3 | **Verschiedene Probleme brauchen verschiedene Formen von Arbeit.** | Manches braucht Code, anderes Menschen, Geld, Verträge, Governance oder gemeinsame Regeln. |
 | 4 | **Es gibt schon ziemlich viel.** | CHATONS, IFTAS, Social.coop, CoSocial, May First, Save Social, European.Social, FediHosting, Newsmast. Nicht alles doppelt bauen. |

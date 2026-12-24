@@ -9,7 +9,7 @@
 Assembly: https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/
 Event: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-millionen-ohne-zentralisierung-der-macht-und-autoritarismus-df/
 
-The shorter wording *„Ohne neue Zentralmacht“* may still appear as a slide slogan, but is **not the registered event title**.
+The shorter wording *„Ohne neue Zentralisierung von Macht“* may still appear as a slide slogan, but is **not the registered event title**.
 
 ## Description / Beschreibung
 

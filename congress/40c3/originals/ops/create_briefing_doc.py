@@ -12,7 +12,7 @@ styles=D.styles; base=styles['Normal'];base.font.name='Aptos';base.font.size=Pt(
 for n,sz in [('Title',23),('Heading 1',13.2),('Heading 2',11)]:
  st=styles[n];st.font.name='Aptos Display';st.font.size=Pt(sz);st.font.bold=True;st.font.color.rgb=RGBColor(30,93,42);st.paragraph_format.space_before=Pt(8);st.paragraph_format.space_after=Pt(3)
 H=D.add_paragraph('40C3  /  FEDIVERSE COMMONS LAB');H.style='Subtitle';H.runs[0].font.color.rgb=RGBColor(52,109,66);H.runs[0].font.bold=True;H.runs[0].font.size=Pt(9)
-D.add_heading('Fediverse für Millionen.\nOhne neue Zentralmacht.',0)
+D.add_heading('Fediverse für Millionen.\nOhne neue Zentralisierung von Macht.',0)
 p=D.add_paragraph('Diskussionsbriefing für die Fediverse-Community');p.runs[0].font.size=Pt(12);p.runs[0].italic=True
 p=D.add_paragraph('Arbeitsstand: 23. Dezember 2026  ·  unabhängig  ·  keine bereits beschlossene Rechtsform');p.runs[0].font.color.rgb=RGBColor(100,111,100);p.runs[0].font.size=Pt(8.8)
 D.add_heading('Worum es geht',1)

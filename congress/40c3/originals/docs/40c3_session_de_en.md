@@ -3,7 +3,7 @@
 **Keine Einreichung erfolgt / Not submitted.**
 
 ## DE
-**Titel:** Fediverse für Millionen? Gemeinsame Dienste ohne neue Zentralmacht
+**Titel:** Fediverse für Millionen? Gemeinsame Dienste ohne neue Zentralisierung von Macht
 
 **Untertitel:** Moderation, Instanzbetrieb, Recht, Finanzierung und demokratische Kontrolle – was fehlt wirklich?
 

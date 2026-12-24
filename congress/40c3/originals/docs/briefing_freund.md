@@ -1,4 +1,4 @@
-# Fediverse für Millionen – ohne neue Zentralmacht
+# Fediverse für Millionen – ohne neue Zentralisierung von Macht
 
 **40C3-Diskussionsskizze | 23. Dezember 2026 | Gesprächsgrundlage, kein fertiges Programm**
 
@@ -16,7 +16,7 @@ Wichtig: Hosting und Software existieren bereits. Die Versorgungslücken sind no
 Keine Entscheidung für Genossenschaft, Verein oder neuen Dachverband. Kein Anspruch, dass ein einzelnes Tool „das Fediverse skaliert“. Keine Übernahme von Instanzmoderation, keine gemeinsame zentrale Sperrinstanz. Keinerlei Repräsentativität der CCC-Rückmeldungen. Kein offizieller CCC-Talk und kein bereits zugesagter Raum.
 
 ## Vorschlag für den 40C3 (27.–30.12.2026)
-**Eine 50-Minuten-Session in/mit der Fediverse-Assembly:** „Fediverse für Millionen? Gemeinsame Dienste ohne neue Zentralmacht“. Auftakt mit 4 Thesen, dann konkrete Sammlung: Was ist das Problem? Welches Projekt löst es bereits? Was fehlt? Wer würde mitarbeiten? Am Ende maximal drei kleine Folgeschritte, keine Gründungsabstimmung.
+**Eine 50-Minuten-Session in/mit der Fediverse-Assembly:** „Fediverse für Millionen? Gemeinsame Dienste ohne neue Zentralisierung von Macht“. Auftakt mit 4 Thesen, dann konkrete Sammlung: Was ist das Problem? Welches Projekt löst es bereits? Was fehlt? Wer würde mitarbeiten? Am Ende maximal drei kleine Folgeschritte, keine Gründungsabstimmung.
 
 **Zusätzliche Formate:** 25-Minuten-Spontantreffen, kurze Mastodon-Posts (DE/EN), Gespräche mit Betreiber*innen, Entwickler*innen, Moderator*innen und Organisationen wie Save Social, IFTAS, Newsmast oder European.Social. Eine freiwillige, anonyme Mini-Umfrage kann ergänzen – nicht ersetzen – was im Raum gesagt wird.
 

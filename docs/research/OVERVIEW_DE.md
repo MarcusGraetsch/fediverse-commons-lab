@@ -1,4 +1,4 @@
-# Forschung in Bewegung: Ein Fediverse für Millionen – ohne neue Zentralmacht
+# Forschung in Bewegung: Ein Fediverse für Millionen – ohne neue Zentralisierung von Macht
 
 **Stand:** 23. Dezember 2026 · **Status:** Arbeitsnotiz, keine abgeschlossene Studie · [English summary](OVERVIEW_EN.md)
 
