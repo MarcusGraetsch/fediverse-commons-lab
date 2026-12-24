@@ -14,7 +14,7 @@ The current QR-enabled German and English PPTX files are also committed under
 `dist/` for direct download: the two `fediverse_model_commons_de_*.pptx` and
 two `fediverse_model_commons_en_*.pptx` files.
 
-Optionally export PDFs with LibreOffice, using a distinct scratch user profile. The earlier, already rendered Congress PPTX/PDF files are still in the user-held ZIP and should be compared during editorial review. The new generated files are **not** claimed to be identical.
+Optionally export PDFs with LibreOffice, using a distinct scratch user profile. The four current generated PPTX files are tracked in `dist/` and include the QR links to the public Fediverse page. The older rendered files remain historical reference material and are not the source of truth for the current decks.
 
 Visual tone: 40C3 Model Citizens' CC0 palette, original geometric elements, system fonts (not redistributed CCC fonts). No CCC logo or implied event affiliation.
 
