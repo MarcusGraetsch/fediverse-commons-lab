@@ -34,6 +34,25 @@ en:[
 async function create(lang,short){
  const pptx=new pptxgen();pptx.layout="LAYOUT_WIDE";pptx.author="Fediverse Commons Lab";pptx.subject="Independent open-ended 40C3 research discussion";pptx.title="Model Citizens / Model Commons";pptx.lang=lang==="de"?"de-DE":"en-US";pptx.theme={headFontFace:"Arial",bodyFontFace:"Arial",lang:pptx.lang};
  const slides=short?[source[lang][0],source[lang][2],source[lang][6],source[lang][7]]:source[lang];
+ const totalSlides=slides.length+2;
+ const charts=lang==="de"?[
+  {file:"iftas-moderation-coverage.svg",title:"Was die IFTAS-Daten zeigen",note:"Freiwillige Stichprobe · kein Zensus des Fediverse · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"},
+  {file:"iftas-roles-2026.svg",title:"Mehrere Aufgaben liegen bei denselben Personen",note:"Freiwillige Stichprobe · kein Maß für jede Instanz · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"}
+ ]:[
+  {file:"iftas-moderation-coverage.svg",title:"What the IFTAS data shows",note:"Voluntary sample · not a census of the Fediverse · Source: IFTAS Social Web Operations / Needs Assessment 2026"},
+  {file:"iftas-roles-2026.svg",title:"Several jobs sit with the same people",note:"Voluntary sample · not a measure of every instance · Source: IFTAS Social Web Operations / Needs Assessment 2026"}
+ ];
+ async function addChartSlides(){
+  for(const chart of charts){
+   const slide=pptx.addSlide();slide.background={color:C.bg};
+   slide.addShape(pptx.ShapeType.rect,{x:0,y:0,w:13.33,h:.11,line:{color:C.green},fill:{color:C.green}});
+   slide.addText("06 / EVIDENCE WITH LIMITS",{x:.68,y:.48,w:11.2,h:.36,fontSize:13,fontFace:"Arial",bold:true,color:C.cyan,margin:0,tracking:1});
+   slide.addText(chart.title,{x:.69,y:.95,w:11.4,h:.55,fontFace:"Arial",fontSize:28,bold:true,color:C.ink,margin:0});
+   slide.addImage({path:path.resolve(__dirname,"../../../web/src/img/fediverse",chart.file),x:.68,y:1.62,w:11.95,h:5.0});
+   slide.addText(chart.note,{x:.70,y:6.78,w:11.6,h:.28,fontFace:"Arial",fontSize:11,color:"AAC3A4",margin:0});
+   slide.addText("FEDIVERSE COMMONS LAB / WIP / NOT OFFICIAL 40C3 MATERIAL",{x:.70,y:7.13,w:10.8,h:.17,fontSize:9,color:"86A38A",margin:0});
+  }
+ }
  for(const [i,s] of slides.entries()){
   const slide=pptx.addSlide();slide.background={color:C.bg};
   // Original modular geometry; not CCC official art.
@@ -52,23 +71,8 @@ async function create(lang,short){
    slide.addText("PERSPEKTIVE / FEEDBACK",{x:10.45,y:6.34,w:2.35,h:.28,fontFace:"Arial",fontSize:9,bold:true,align:"center",color:C.ink,margin:0});
   }
   slide.addText("FEDIVERSE COMMONS LAB / WIP / NOT OFFICIAL 40C3 MATERIAL",{x:.70,y:7.13,w:10.8,h:.17,fontSize:9,color:"86A38A",margin:0});
-  slide.addText(String(i+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0"),{x:11.4,y:7.06,w:1.1,h:.23,align:"right",fontSize:10,color:C.orange,margin:0});
- }
- const charts=lang==="de"?[
-  {file:"iftas-moderation-coverage.svg",title:"Was die IFTAS-Daten zeigen",note:"Freiwillige Stichprobe · kein Zensus des Fediverse · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"},
-  {file:"iftas-roles-2026.svg",title:"Mehrere Aufgaben liegen bei denselben Personen",note:"Freiwillige Stichprobe · kein Maß für jede Instanz · Quelle: IFTAS Social Web Operations / Needs Assessment 2026"}
- ]:[
-  {file:"iftas-moderation-coverage.svg",title:"What the IFTAS data shows",note:"Voluntary sample · not a census of the Fediverse · Source: IFTAS Social Web Operations / Needs Assessment 2026"},
-  {file:"iftas-roles-2026.svg",title:"Several jobs sit with the same people",note:"Voluntary sample · not a measure of every instance · Source: IFTAS Social Web Operations / Needs Assessment 2026"}
- ];
- for(const chart of charts){
-  const slide=pptx.addSlide();slide.background={color:C.bg};
-  slide.addShape(pptx.ShapeType.rect,{x:0,y:0,w:13.33,h:.11,line:{color:C.green},fill:{color:C.green}});
-  slide.addText("06 / EVIDENCE WITH LIMITS",{x:.68,y:.48,w:11.2,h:.36,fontSize:13,fontFace:"Arial",bold:true,color:C.cyan,margin:0,tracking:1});
-  slide.addText(chart.title,{x:.69,y:.95,w:11.4,h:.55,fontFace:"Arial",fontSize:28,bold:true,color:C.ink,margin:0});
-  slide.addImage({path:path.resolve(__dirname,"../../../web/src/img/fediverse",chart.file),x:.68,y:1.62,w:11.95,h:5.0});
-  slide.addText(chart.note,{x:.70,y:6.78,w:11.6,h:.28,fontFace:"Arial",fontSize:11,color:"AAC3A4",margin:0});
-  slide.addText("FEDIVERSE COMMONS LAB / WIP / NOT OFFICIAL 40C3 MATERIAL",{x:.70,y:7.13,w:10.8,h:.17,fontSize:9,color:"86A38A",margin:0});
+  slide.addText(String(i+1).padStart(2,"0")+" / "+String(totalSlides).padStart(2,"0"),{x:11.4,y:7.06,w:1.1,h:.23,align:"right",fontSize:10,color:C.orange,margin:0});
+  if(i===1)await addChartSlides();
  }
  const name="fediverse_model_commons_"+lang+(short?"_lightning":"_discussion")+".pptx";
  return pptx.writeFile({fileName:path.join(OUT,name)});
