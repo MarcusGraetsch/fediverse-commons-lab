@@ -14,20 +14,20 @@ cd fediverse-commons-lab
 ls congress/40c3/originals/{slides,docs,ops}
 
 # Work on the improved research, bilingual site, interview form and Congress kit:
-git switch feat/40c3-research-kit
+git switch main
 cat ops/CODEX_HANDOFF.md
 ```
 
-Open [draft PR #1](https://github.com/MarcusGraetsch/fediverse-commons-lab/pull/1) for the current unmerged research/site work. **Do not assume the website or a survey is live.** Review texts in both German and English, especially the evidence classes and privacy rules.
+The research/site work is merged into `main`. The public website is live at [`working-notes.org/fediverse`](https://www.working-notes.org/fediverse/). The questionnaire is still not a data-collecting service. Review texts in both German and English, especially the evidence classes and privacy rules.
 
 ## Your next tasks
 
 1. Verify all 30 originals against `congress/40c3/ORIGINAL_ASSETS.md`; inspect slides/documents for clipping, broken fonts, unreviewed claims, hidden metadata and any individual attribution.
 2. Keep the originals in `originals/` as an untouched source snapshot. Work on editable copies or generators elsewhere on the feature branch.
-3. Build and test the DE/EN 11ty site under `web/`, including four role-based visitor flows, accessibility and offline-only interview notes. Do not silently deploy it.
+3. Build and test the DE/EN 11ty site under `web/`, including four role-based visitor flows, accessibility and offline-only interview notes. Production changes belong in a reviewed Working-Notes change.
 4. Integrate the public-facing site through a **separate pull request** to [`working-notes`](https://github.com/MarcusGraetsch/working-notes). Preserve unrelated site sections and VM sync jobs.
 5. The public survey is **not live**: operator, privacy, security, retention, EU-hosting and permissions must be approved before collecting responses.
-6. Coordinate with Fediverse Assembly events; do not claim a session is booked unless the CCC Hub confirms it.
+6. Coordinate with the public Fediverse Assembly event page; keep the event time and venue synchronized with the CCC Hub.
 7. Keep this research explicitly work-in-progress, discussion-led and not committed to a new legal organization. Publicly refer to **Save Social** as an organization, not individual founders.
 
 ## Public-repository safety

@@ -2,9 +2,9 @@
 
 **Snapshot:** 23 December 2026 · **Status:** Working report, not a finished study · [Deutsch](OVERVIEW_DE.md)
 
-We started with a question about a possible cooperative federation of independent Fediverse instances. After several rounds of research, the more useful question is: **Which problems need better software, which need shared work, which need funding — and which require democratic control?**
+We want to understand what a Fediverse for millions needs: wider reach, reliable operations, shared work and democratic responsibility. The practical question is: **Which problems need better software, which need shared work, which need funding — and which need good governance?**
 
-A new legal organization might help. It might also create extra bureaucracy, dependencies and power structures. We don't want to decide before understanding the needs.
+That may require new structures, or it may mean connecting existing projects more effectively. We should understand the need, the labor, the power and the legal responsibility before deciding.
 
 ## Six connected problems
 
@@ -73,4 +73,4 @@ Previous budget figures were only **illustrative hypotheses** (roughly €490 / 
 
 [Challenge our assumptions](https://github.com/MarcusGraetsch/fediverse-commons-lab/issues/5) · [40C3 Fediverse Assembly](https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/)
 
-*Work in progress. This is an invitation to investigate, not a call to establish a particular organization.*
+*Work in progress. This is an invitation to investigate and develop a shared direction together.*

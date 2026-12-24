@@ -2,9 +2,9 @@
 
 **Stand:** 23. Dezember 2026 · **Status:** Arbeitsnotiz, keine abgeschlossene Studie · [English summary](OVERVIEW_EN.md)
 
-Wir haben uns zunächst gefragt, ob ein Verbund unabhängiger Fediverse-Instanzen eine Genossenschaft brauchen könnte. Nach mehreren Forschungsrunden ist die Frage interessanter geworden: **Welche Probleme lösen wir mit Software, welche mit gemeinsamer Arbeit, welche mit Geld – und welche nur durch demokratisch geregelte Verantwortung?**
+Wir wollen verstehen, was ein Fediverse für Millionen Menschen braucht: mehr Reichweite, verlässlichen Betrieb, gemeinsame Arbeit und demokratische Verantwortung. Die zentrale Frage lautet: **Welche Probleme lösen wir mit Software, welche mit gemeinsamer Arbeit, welche mit Geld – und welche durch gute Governance?**
 
-Eine neue Organisation kann helfen. Sie kann aber auch eine zusätzliche Bürokratie und neue Abhängigkeiten schaffen. Das wollen wir nicht einfach voraussetzen.
+Dafür müssen vielleicht neue Strukturen entstehen, vielleicht lassen sich vorhandene Projekte besser verbinden. Das wollen wir nicht behaupten, bevor wir Bedarf, Arbeit, Macht und rechtliche Verantwortung genauer verstanden haben.
 
 ## Die kurze Antwort: Sechs Baustellen, keine Wunderwaffe
 
@@ -106,4 +106,4 @@ Keine rechtliche Auskunft ohne Prüfung des konkreten Betriebsmodells. Keine rep
 
 [Im GitHub-Issue widersprechen oder ergänzen](https://github.com/MarcusGraetsch/fediverse-commons-lab/issues/5) · [40C3 Fediverse Assembly](https://events.ccc.de/congress/2026/hub/de/assembly/fediverse/)
 
-*Work in progress. Dieses Dossier ist ein Gesprächsangebot, kein Gründungsaufruf.*
+*Work in progress. Dieses Dossier ist ein Gesprächsangebot, aus dem gemeinsam eine tragfähige Richtung entstehen soll.*

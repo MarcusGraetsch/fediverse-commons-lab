@@ -13,7 +13,7 @@ Official links:
 
 ## Mastodon / Deutsch — Assembly und Kritik gesucht
 
-Auf dem 40C3 gibt es eine Fediverse Assembly – einen Treffpunkt für Menschen, die offene soziale Netzwerke nutzen, entwickeln, erforschen oder betreiben. Im Umfeld der Assembly findet außerdem die Veranstaltung **„Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus“** statt.
+Auf dem 40C3 gibt es eine Fediverse Assembly – einen Treffpunkt für Menschen, die offene soziale Netzwerke nutzen, entwickeln, erforschen oder betreiben. Dort findet außerdem die Veranstaltung **„Fediverse für Millionen – ohne Zentralisierung der Macht und Autoritarismus“** statt.
 
 Ich arbeite an einer offenen Bestandsaufnahme zu Betrieb, Moderation, Tools, Finanzierung und demokratischer Kontrolle. Bevor daraus falsche Gewissheiten werden: Welche Annahmen sind falsch, welche Projekte fehlen, und wo klingt das nach Organisationsromantik? Ich freue mich besonders über Widerspruch und konkrete Erfahrungen. #fediverse #40c3
 
@@ -24,7 +24,7 @@ Veranstaltung: https://events.ccc.de/congress/2026/hub/de/event/fediverse-fur-mi
 
 Das Fediverse soll eine echte Alternative für Millionen Menschen werden. Doch Instanzbetrieb, Moderation, Security, rechtliche Pflichten und die Finanzierung der Arbeit erledigen sich nicht durch offene Protokolle allein.
 
-Brauchen wir neue Organisationen – oder bessere Tools und mehr Zusammenarbeit mit bestehenden Projekten?
+Welche Arbeit müssen wir gemeinsam organisieren – bessere Tools, bezahlte Unterstützung, Governance oder mehr Zusammenarbeit mit bestehenden Projekten?
 
 Auf dem #40c3 würde ich gern sammeln, was wirklich fehlt. **Was belastet euch am stärksten? Und was darf auf keinen Fall zentralisiert werden?**
 
@@ -32,7 +32,7 @@ Auf dem #40c3 würde ich gern sammeln, was wirklich fehlt. **Was belastet euch a
 
 ## Mastodon / Deutsch — tools first
 
-Bevor wir eine neue Fediverse-Organisation gründen: Welche existierenden Open-Source-Projekte für Moderation, Backups, Security, Onboarding oder rechtliche Dokumentation brauchen eigentlich Leute, Tests oder Finanzierung?
+Bevor wir neue Strukturen aufbauen: Welche existierenden Open-Source-Projekte für Moderation, Backups, Security, Onboarding oder rechtliche Dokumentation brauchen eigentlich Leute, Tests oder Finanzierung?
 
 Ich suche konkrete Erfahrungsberichte, auch über gescheiterte Kooperationen. #40c3 #fediverse
 

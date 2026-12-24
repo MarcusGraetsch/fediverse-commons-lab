@@ -6,11 +6,11 @@
 
 Wir erforschen gemeinsam, was unabhängige Fediverse-Instanzen brauchen, um langfristig gut zu funktionieren: Moderation, sicheren Betrieb, offene Tools, Finanzierung, rechtliche Unterstützung und echte demokratische Mitsprache.
 
-Vielleicht ist ein kooperativer Verbund hilfreich. Vielleicht ist es sinnvoller, vorhandene Projekte zu unterstützen. Vielleicht braucht es beides – oder eine ganz andere Antwort. **Wir haben uns noch nicht entschieden.**
+Wir wollen genauer verstehen, was in Governance, gemeinsamer Arbeit und Infrastruktur aktiv organisiert werden muss, damit das Fediverse mehr Menschen erreicht, wachsen kann und trotzdem dezentral bleibt. Dazu gehören auch die schwierigen gesetzlichen Anforderungen in Europa und die Frage, wie wir mit dem Druck großer Plattformunternehmen umgehen.
 
-We explore how independent Fediverse services could work better **without** giving up local autonomy. We do not assume that a new cooperative or legal entity is the answer.
+We explore how independent Fediverse services can reach more people, scale their work and meet legal and organizational demands **without** giving up local autonomy. The goal is to understand what we should organize together, where existing projects already help and where new structures may be useful.
 
-> **Work in progress · 23 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. The related 40C3 event has a Hub page; there is no community mandate for an organization.
+> **Work in progress · 24 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. The related 40C3 event has a public Hub page and an announced time; this project does not speak for the Assembly or the wider Fediverse.
 
 ## Find your way in / Finde deinen Einstieg
 
@@ -41,7 +41,7 @@ npx @11ty/eleventy --serve
 
 Open `http://localhost:8080/fediverse/` or `/fediverse/en/`. The locally exporting interview notepad is at `/fediverse/interview/`.
 
-**Publishing to [working-notes.org](https://www.working-notes.org/) will be a separate reviewed PR** to [MarcusGraetsch/working-notes](https://github.com/MarcusGraetsch/working-notes). Nothing has been deployed to that site yet.
+The reviewed public site is live at [working-notes.org/fediverse](https://www.working-notes.org/fediverse/). Its source was integrated into [MarcusGraetsch/working-notes](https://github.com/MarcusGraetsch/working-notes) and deployed separately. The public questionnaire is still not a data-collecting service.
 
 ## What is actually in this repository?
 
