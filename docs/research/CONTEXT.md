@@ -11,7 +11,7 @@ We explicitly compare:
 - mutual aid and contractual cooperation;
 - professional shared services;
 - an e.V., an eG, a hybrid or other legal forms;
-- the possibility that **no new organization** is needed.
+- the possibility that existing projects, new structures or a combination of both may be needed.
 
 ## Research already drafted
 

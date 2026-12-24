@@ -13,9 +13,9 @@ The shorter wording *„Ohne neue Zentralmacht“* may still appear as a slide s
 
 ## Description / Beschreibung
 
-**DE:** Wie wird das Fediverse zuverlässig und zugänglich für Millionen Menschen, ohne seine Vielfalt und demokratischen Möglichkeiten zu verlieren? Kleine Instanzen kämpfen mit Moderation, Administration, IT-Sicherheit, Finanzierung und rechtlichen Pflichten. Aber nicht jede Lösung verlangt eine neue Organisation: Vielleicht fehlen bessere Tools, Dokumentation, Menschen, gemeinsame Dienste oder tragfähige Kooperationen. Wir sammeln konkrete Probleme, vorhandene Lösungen, Widersprüche und mögliche kleine Experimente – offen, ohne Gründungsbeschluss.
+**DE:** Wie wird das Fediverse zuverlässig und zugänglich für Millionen Menschen, ohne seine Vielfalt und demokratischen Möglichkeiten zu verlieren? Kleine Instanzen kämpfen mit Moderation, Administration, IT-Sicherheit, Finanzierung und rechtlichen Pflichten. Wir wollen verstehen, welche Arbeit, Governance, Dienste und Kooperationen dafür aktiv organisiert werden müssen. Dazu gehören auch EU-Digitalgesetze und der Umgang mit dem Druck großer Plattformunternehmen. Wir sammeln konkrete Probleme, vorhandene Lösungen, Widersprüche und mögliche nächste Schritte.
 
-**EN:** How can the Fediverse become reliable and accessible to millions without sacrificing local autonomy? Operators face moderation, maintenance, security, funding and legal-workload challenges. Instead of assuming we need a new organization, we map needs and what already exists, distinguish software from social and economic problems, and sketch small reversible experiments.
+**EN:** How can the Fediverse become reliable and accessible to millions without sacrificing local autonomy? Operators face moderation, maintenance, security, funding and legal-workload challenges. We want to understand what needs to be organized in governance, shared work, services and cooperation, including European digital law and pressure from big platforms. We map needs and what already exists, distinguish technical from social and economic problems, and sketch possible next steps.
 
 **Audience:** instance operators, moderators, developers, users, researchers, cooperatives, hosting providers, civil-society organizations, people with dissenting views.
 
@@ -40,7 +40,7 @@ The shorter wording *„Ohne neue Zentralmacht“* may still appear as a slide s
 
 ## Session safeguards
 
-- No assumption that a cooperative is the answer.
+- No assumption that one legal or organizational form will solve every problem.
 - Invite disagreement and perspectives of unpaid moderators and smaller instances.
 - No live publication of identifiable quotes or private infrastructure details.
 - Photograph boards only when everyone understands whether they contain personal information.

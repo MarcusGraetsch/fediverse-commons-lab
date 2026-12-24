@@ -3,7 +3,7 @@
   "use strict";
   var root=document.querySelector("[data-journey]");
   if(!root) return;
-  document.querySelectorAll("strong").forEach(function(el){el.textContent=el.textContent.replace("#Fediverse40C3","#fediverse #40c3")});
+
   var lang=document.documentElement.lang==="en"?"en":"de";
   var texts={
     de:{

@@ -4,11 +4,11 @@
 
 - [x] Establish independent research repo and scope.
 - [x] Prepare an unregistered SoS concept and interview questions.
-- [x] Create draft bilingual static research pages (not published).
+- [x] Create and publish reviewed bilingual static research pages.
 - [x] Prepare the brief as open inspiration for Congress conversations and later follow-up. No pre-Congress outreach deadline.
 - [x] Confirm Assembly/event slot: 29 December 2026, 16:25–17:25, Fediverse Assembly stage. Recheck the Hub immediately before the event.
-- [ ] Transfer pre-generated ZIP to developer VM if the public asset bundle is needed.
-- [x] Review and test website in a working-notes feature branch. Static build, route checks and the draft PR build pass; final browser check remains an on-site precaution.
+- [x] Keep the pre-generated ZIP out of the public workflow; the reviewed originals and generated decks are in GitHub.
+- [x] Review, integrate and deploy the website in the canonical working-notes checkout. Static build, route checks and live HTTP checks pass; final browser check remains an on-site precaution.
 - [x] Prepare the live run sheet for the workshop, QR handoff and privacy-safe follow-up.
 - [ ] Share short discussion posts without fabricated claims of affiliation or outcomes.
 - [ ] Record interviews only with informed agreement.

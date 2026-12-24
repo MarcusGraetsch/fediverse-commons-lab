@@ -1,6 +1,6 @@
 # Static research preview (DE / EN)
 
-This is the **public, non-collecting** frontend prototype for working-notes.org. It runs locally without a backend, cookies, analytics or remote fonts.
+This is the **public, non-collecting** frontend for working-notes.org. It runs without a backend, cookies, analytics or remote fonts. The reviewed pages are published at `https://working-notes.org/fediverse/`.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ Open `http://localhost:8080/fediverse/` and `http://localhost:8080/fediverse/en/
 
 ## Integration into working-notes
 
-The existing working-notes repo already uses 11ty and copies `src/css` and `src/vendor` through to the output. On a **separate working-notes feature branch**, copy:
+The existing working-notes repo already uses 11ty and copies `src/css` and `src/vendor` through to the output. For a new change, use a **separate working-notes feature branch** and copy:
 
 - `web/src/fediverse/*` → `working-notes/src/fediverse/*`
 - `web/src/css/commons-*.css` → `working-notes/src/css/`
@@ -24,4 +24,4 @@ The existing working-notes repo already uses 11ty and copies `src/css` and `src/
 
 Do not copy the temporary `web/.eleventy.js` or `web/package.json` over the real project's configuration. Verify routes and `npm run build` in the actual working-notes repo.
 
-**Do not publish** before content, accessibility, data protection and the named responsible site's approval have been reviewed. The role explorer is client-side and stateless; the interview tool uses only in-memory fields and explicitly triggered local JSON export. Do not invent a survey backend.
+The published pages passed content, accessibility, data-protection and responsible-site review. The role explorer is client-side and stateless; the interview tool uses only in-memory fields and explicitly triggered local JSON export. Do not turn it into a survey backend without a separate privacy and security review.

@@ -32,4 +32,4 @@ https://github.com/MarcusGraetsch/fediverse-commons-lab
 
 ## Wenn du Gesprächsnotizen hast
 
-Nur mit Einverständnis anonymisieren, lokal als JSON exportieren und sicher an Marcus schicken. Keine privaten Notizen oder identifizierenden Angaben öffentlich posten.
+Nur mit Einverständnis anonymisieren, lokal als JSON exportieren und sicher an Marcus schicken, wenn die Notizen in die gemeinsame Auswertung einfließen sollen. Keine privaten Notizen oder identifizierenden Angaben öffentlich posten.

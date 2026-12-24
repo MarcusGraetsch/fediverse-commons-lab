@@ -12,23 +12,23 @@ const source = {
 de:[
   {title:"Fediverse für Millionen.",accent:"Ohne neue Zentralmacht.",body:"Offene Protokolle sind der Anfang. Verantwortung verteilt sich nicht von selbst.",tag:"MODEL CITIZENS / MODEL COMMONS"},
   {title:"Es hängt zu viel an zu wenigen.",body:"Updates. Moderation. Sicherheit. Beschwerden. Verwaltung. Und dann noch ein Wochenende.",tag:"DIE ARBEIT"},
-  {title:"Nicht alles braucht eine neue Organisation.",body:"Manches braucht besseren Code.\nAnderes braucht Zeit, Geld, Verträge oder gemeinsame Regeln.",tag:"VERSCHIEDENE PROBLEME / VERSCHIEDENE ANTWORTEN"},
+  {title:"Verschiedene Probleme brauchen verschiedene Arbeit.",body:"Manches braucht besseren Code.\nAnderes braucht Zeit, Geld, Governance oder gemeinsame Regeln.",tag:"VERSCHIEDENE PROBLEME / VERSCHIEDENE ANTWORTEN"},
   {title:"Es gibt schon ziemlich viel.",body:"CHATONS · IFTAS · Social.coop · CoSocial\nMay First · Newsmast · FediHosting\nSave Social · European.Social",tag:"BITTE NICHT ALLES DOPPELT BAUEN"},
   {title:"Die schwierige Frage heißt Macht.",body:"Wer hat Root? Wer setzt die Regeln?\nWer finanziert die Arbeit? Und wer darf wieder gehen?",tag:"DEMOKRATIE IST MEHR ALS EIN ABSTIMMUNGSKNOPF"},
   {title:"Kleine Tests statt großer Satzung.",body:"01  Wissen & Restore-Übungen teilen\n02  Bezahlte Betriebsunterstützung testen\n03  Moderationshilfe mit lokaler Entscheidungshoheit",tag:"FREIWILLIG / REVERSIBEL / KRITISCH PRÜFBAR"},
   {title:"Was fehlt euch wirklich?",body:"Was kostet Zeit, Geld und Nerven?\nWelche vorhandenen Tools übersehen wir?\nWas darf niemals zentralisiert werden?",tag:"DAS IST KEINE REPRÄSENTATIVE UMFRAGE"},
-  {title:"Model Citizens → Model Commons?",body:"Noch keine fertige Antwort.\nBringt Erfahrung, gute Tools und Gegenargumente mit.",tag:"WORK IN PROGRESS · DISKUSSION ERWÜNSCHT",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
+  {title:"Model Citizens → Model Commons?",body:"Wir sammeln Anforderungen und Ideen.\nBringt Erfahrung, gute Tools und Gegenargumente mit.",tag:"WORK IN PROGRESS · DISKUSSION ERWÜNSCHT",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
   {title:"Wie bleiben wir in Kontakt?",body:"@koinonikos@mastodon.social\n@berlinfediday@berlin.social\n#fediverse #40c3\nBerlin FediDay 2027: berlinfedi.day",tag:"NACH DEM WORKSHOP · FOLGT UNS IM FEDIVERSE",link:"events.ccc.de · working-notes.org/fediverse",contact:true}
 ],
 en:[
   {title:"A Fediverse for Millions.",accent:"No New Centers of Control.",body:"Open protocols are the beginning. They don't distribute responsibility on their own.",tag:"MODEL CITIZENS / MODEL COMMONS"},
   {title:"Too much depends on too few.",body:"Updates. Moderation. Security. Complaints. Paperwork. And another weekend on call.",tag:"THE WORK"},
-  {title:"Not every problem needs a new organization.",body:"Some need better code.\nOthers need people, funding, agreements or democratic rules.",tag:"DIFFERENT PROBLEMS / DIFFERENT ANSWERS"},
+  {title:"Different problems need different work.",body:"Some need better code.\nOthers need people, funding, governance or rules.",tag:"DIFFERENT PROBLEMS / DIFFERENT ANSWERS"},
   {title:"A lot already exists.",body:"CHATONS · IFTAS · Social.coop · CoSocial\nMay First · Newsmast · FediHosting\nSave Social · European.Social",tag:"SUPPORT EXISTING WORK BEFORE DUPLICATING IT"},
   {title:"The difficult question is power.",body:"Who holds the admin keys? Who sets the rules?\nWho pays for the work? Who can leave?",tag:"DEMOCRACY NEEDS MORE THAN A VOTE BUTTON"},
   {title:"Small tests, not a grand constitution.",body:"01  Shared playbooks and restore drills\n02  Paid operations support\n03  Moderation help with local final authority",tag:"VOLUNTARY / REVERSIBLE / CRITICALLY TESTED"},
   {title:"What do you actually need?",body:"What eats your time, money and energy?\nWhich existing tools have we missed?\nWhat must never be centralized?",tag:"THIS IS NOT A REPRESENTATIVE SURVEY"},
-  {title:"Model Citizens → Model Commons?",body:"We don't have a finished answer.\nBring your experience, tools and objections.",tag:"WORK IN PROGRESS · DISCUSSION WELCOME",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
+  {title:"Model Citizens → Model Commons?",body:"We are mapping needs and possible directions.\nBring your experience, tools and objections.",tag:"WORK IN PROGRESS · DISCUSSION WELCOME",link:"github.com/MarcusGraetsch/fediverse-commons-lab"},
   {title:"How do we stay in touch?",body:"@koinonikos@mastodon.social\n@berlinfediday@berlin.social\n#fediverse #40c3\nBerlin FediDay 2027: berlinfedi.day",tag:"AFTER THE WORKSHOP · FOLLOW THE FEDIVERSE",link:"events.ccc.de · working-notes.org/fediverse",contact:true}
 ]};
 async function create(lang,short){
