@@ -1,4 +1,6 @@
-# Bilingual editable slides
+# Bilingual editable slides (archive)
+
+> **Superseded.** The deck used at 40C3 is in [`../slides/`](../slides/). The files here are the earlier version.
 
 The 8-slide discussion deck and shorter lightning version can be regenerated in **German and English** from this source:
 

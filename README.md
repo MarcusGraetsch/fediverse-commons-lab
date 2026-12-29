@@ -12,6 +12,9 @@ We explore how independent Fediverse services can reach more people, scale their
 
 > **Work in progress · 24 December 2026.** This is an independent research and discussion project, not an official CCC/40C3, Fediverse Assembly, Save Social or European.Social activity. The related 40C3 event has a public Hub page and an announced time; this project does not speak for the Assembly or the wider Fediverse.
 
+
+**Workshop 40C3 / workshop material:** [aktuelle Folien (PDF, PPTX)](congress/40c3/slides/) · [Website](https://www.working-notes.org/fediverse/) · [Ablaufzettel](congress/40c3/LIVE_RUN_SHEET.md)
+
 ## Find your way in / Finde deinen Einstieg
 
 | | Deutsch | English |

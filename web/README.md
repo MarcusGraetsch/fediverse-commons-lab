@@ -20,6 +20,7 @@ The existing working-notes repo already uses 11ty and copies `src/css` and `src/
 
 - `web/src/fediverse/*` → `working-notes/src/fediverse/*`
 - `web/src/css/commons-*.css` → `working-notes/src/css/`
+- `web/src/img/fediverse/pixel/*` → `working-notes/src/img/fediverse/pixel/`
 - `web/src/vendor/fediverse/*` → `working-notes/src/vendor/fediverse/`
 
 Do not copy the temporary `web/.eleventy.js` or `web/package.json` over the real project's configuration. Verify routes and `npm run build` in the actual working-notes repo.
